@@ -1,0 +1,458 @@
+block,key,logS,source,inchikey,name,smiles,primary
+ACTIUHUUMQJHFO,datasets_new:223,-7.5196,datasets_new,ACTIUHUUMQJHFO-UPTCCGCDSA-N,,,True
+ACTIUHUUMQJHFO,doi:10.3390/foods8100502,-6.936,literature_flav_quin,ACTIUHUUMQJHFO-UPTCCGCDSA-N,coenzyme Q10,,False
+AELQFIANZRYKMS,ChEMBL:Aqueous solubility of the compound at room temperature by HPLC,-1.301,ChEMBL,AELQFIANZRYKMS-UHFFFAOYSA-N,"7-[2-(diethylamino)ethoxy]-5-hydroxy-3-methoxy-2-(3,4,5-trihydroxyphenyl)chromen-4-one;hydrochloride",CCN(CC)CCOC1=CC(=C2C(=C1)OC(=C(C2=O)OC)C3=CC(=C(C(=C3)O)O)O)O.Cl,True
+AETKQQBRKSELEL,datasets_new:282,-3.6339,datasets_new,AETKQQBRKSELEL-ZHACJKMWSA-N,,,True
+AIGAZQPHXLWMOJ,ChEMBL:Aqueous solubility of the compound by HPLC method,-6.4414,ChEMBL,AIGAZQPHXLWMOJ-UHFFFAOYSA-N,Tanshinone I,CC1=C2C=CC3=C(C2=CC=C1)C(=O)C(=O)C4=C3OC=C4C,True
+AIGAZQPHXLWMOJ,datasets_inS:727,-5.383,datasets_inS,AIGAZQPHXLWMOJ-UHFFFAOYSA-N,,,True
+AOJJSUZBOXZQNB,datasets_inS:764,-3.768,datasets_inS,AOJJSUZBOXZQNB-TZSSRYMLSA-N,,,True
+AOJJSUZBOXZQNB,doi:10.3390/molecules29112567,-3.258,literature_flav_quin,AOJJSUZBOXZQNB-TZSSRYMLSA-N,doxorubicin,,False
+AOJJSUZBOXZQNB,structured:2532,-2.663,structured,AOJJSUZBOXZQNB-UHFFFAOYSA-N,Doxorubicin,,True
+AOJJSUZBOXZQNB,ChEMBL:Solubility was measured in D2O using 1H NMR integration of the C-20 ethyl group ,-2.4342,ChEMBL,AOJJSUZBOXZQNB-TZSSRYMLSA-N,doxorubicin,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1,True
+AOJJSUZBOXZQNB,doi:10.2147/ijn.s359666,-2.32,literature_flav_quin,AOJJSUZBOXZQNB-TZSSRYMLSA-N,doxorubicin,,False
+AOJJSUZBOXZQNB,datasets_inS:765,-1.74,datasets_inS,AOJJSUZBOXZQNB-UHFFFAOYSA-N,,,True
+AOJJSUZBOXZQNB,datasets_inS:695,-1.44,datasets_inS,AOJJSUZBOXZQNB-TZSSRYMLSA-N,,,True
+AOJJSUZBOXZQNB,doi:10.3390/gels9050421,-1.036,literature_flav_quin,AOJJSUZBOXZQNB-TZSSRYMLSA-N,doxorubicin,,False
+APAJFZPFBHMFQR,datasets_inS:818,-5.89,datasets_inS,APAJFZPFBHMFQR-UHFFFAOYSA-N,,,True
+APKFDSVGJQXUKY,ChEMBL:Solubility of compound in saline by HPLC analysis,-5.9657,ChEMBL,APKFDSVGJQXUKY-ZCGADPMASA-N,Ambisome,C[C@H]1/C=C/C=C/C=C/C=C/C=C/C=C/C=C/[C@@H](CC2[C@@H]([C@H](C[C@](O2)(C[C@H](C[C@H]([C@@H](CC[C@H](C[C@H](CC(=O)O[C@H]([C@@H]([C@@H]1O)C)C)O)O)O)O)O)O)O)C(=O)O)O[C@H]3[C@H]([C@H]([C@@H]([C@H](O3)C)O)N)O,True
+APKFDSVGJQXUKY,structured:2507,-3.091,structured,APKFDSVGJQXUKY-UHFFFAOYSA-N,Amphotericin B,,True
+AQXYVFBSOOBBQV,datasets_inS:768,-4.872,datasets_inS,AQXYVFBSOOBBQV-UHFFFAOYSA-N,,,True
+AQXYVFBSOOBBQV,AqSolDB,-3.824,AqSolDB,AQXYVFBSOOBBQV-UHFFFAOYSA-N,1-AMINO-4-HYDROXYANTHRAQUINONE,NC1=CC=C(O)C2=C1C(=O)C1=CC=CC=C1C2=O,True
+ASDLSKCKYGVMAI,datasets_new:226,-4.4933,datasets_new,ASDLSKCKYGVMAI-UHFFFAOYSA-N,,,True
+ASDLSKCKYGVMAI,doi:10.3390/molecules26237205,-4.4,literature_flav_quin,ASDLSKCKYGVMAI-UHFFFAOYSA-N,anthraquinone-2-carboxylic acid,,True
+AYMYWHCQALZEGT,doi:10.3389/fonc.2025.1725848,-3.736,literature_flav_quin,AYMYWHCQALZEGT-ORCRQEGFSA-N,butein,,False
+AYUNIORJHRXIBJ,ChEMBL:Solubility in water,-4.26765,ChEMBL,AYUNIORJHRXIBJ-JDHGPBJTSA-N,tanespimycin,C=CCNC1=C2C[C@@H](C)C[C@H](OC)[C@H](O)[C@@H](C)/C=C(C)[C@H](OC(N)=O)[C@@H](OC)/C=CC=C(/C)C(=O)NC(=CC1=O)C2=O,True
+AYUNIORJHRXIBJ,ChEMBL:Solubility of the compound in water,-4.2007,ChEMBL,AYUNIORJHRXIBJ-JDHGPBJTSA-N,tanespimycin,C=CCNC1=C2C[C@@H](C)C[C@H](OC)[C@H](O)[C@@H](C)/C=C(C)[C@H](OC(N)=O)[C@@H](OC)/C=CC=C(/C)C(=O)NC(=CC1=O)C2=O,True
+AZQWKYJCGOJGHM,datasets_inS:674,-0.99,datasets_inS,AZQWKYJCGOJGHM-UHFFFAOYSA-N,,,True
+AZQWKYJCGOJGHM,datasets_inS:769,-0.93,datasets_inS,AZQWKYJCGOJGHM-UHFFFAOYSA-N,,,True
+AZQWKYJCGOJGHM,AqSolDB,-0.89,AqSolDB,AZQWKYJCGOJGHM-UHFFFAOYSA-N,"1,4-benzoquinone",O=C1C=CC(=O)C=C1,True
+AZQWKYJCGOJGHM,structured:2125,-0.775,structured,AZQWKYJCGOJGHM-UHFFFAOYSA-N,"1,4-Benzoquinone",,True
+AZQWKYJCGOJGHM,structured:2915,-0.56,structured,AZQWKYJCGOJGHM-UHFFFAOYSA-N,"1,4-Benzoquinone",,True
+BABJNKGTTYCTOO,datasets_new:228,-5.3277,datasets_new,BABJNKGTTYCTOO-ULCDLSAGSA-N,,,True
+BBFYUPYFXSSMNV,datasets_new:291,-1.3461,datasets_new,BBFYUPYFXSSMNV-HMGRVEAOSA-N,,,True
+BBNQQADTFFCFGB,datasets_inS:770,-4.626,datasets_inS,BBNQQADTFFCFGB-UHFFFAOYSA-N,,,True
+BBNQQADTFFCFGB,AqSolDB,-4.6024,AqSolDB,BBNQQADTFFCFGB-UHFFFAOYSA-N,purpurin,O=C1c2ccccc2C(=O)c2c(O)c(O)cc(O)c21,True
+BGBDMEPBLWJCHI,datasets_new:292,-1.427,datasets_new,BGBDMEPBLWJCHI-UHFFFAOYSA-N,,,True
+BGBDMEPBLWJCHI,structured:2884,-1.127,structured,BGBDMEPBLWJCHI-UHFFFAOYSA-N,D&C Green 5,,True
+BGVCGTNXEKDVCB,datasets_new:293,-1.5988,datasets_new,BGVCGTNXEKDVCB-UHFFFAOYSA-N,,,True
+BHQURWVVUKBNJG,ChEMBL:Solubility of the compound in water by UV-visible spectrophotometry,-5.0665,ChEMBL,BHQURWVVUKBNJG-UHFFFAOYSA-N,"8-[(dimethylamino)methyl]-5,6,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",CN(C)CC1=C(C(=C(C2=C1OC(=CC2=O)C3=CC=C(C=C3)O)O)O)O,True
+BIIVYFLTOXDAOV,datasets_inS:772,-5.39,datasets_inS,BIIVYFLTOXDAOV-YVEFUNNKSA-N,,,True
+BIIVYFLTOXDAOV,AqSolDB,-4.26,AqSolDB,BIIVYFLTOXDAOV-YVEFUNNKSA-N,"2-(2-chlorophenyl)-5,7-dihydroxy-8-[(3S,4R)-3-hydroxy-1-methylpiperidin-4-yl]chromen-4-one",CN1CC[C@@H]([C@@H](C1)O)C2=C(C=C(C3=C2OC(=CC3=O)C4=CC=CC=C4Cl)O)O,True
+BIIVYFLTOXDAOV,ChEMBL:Solubility of the compound,-2.5468,ChEMBL,BIIVYFLTOXDAOV-YVEFUNNKSA-N,"2-(2-chlorophenyl)-5,7-dihydroxy-8-[(3S,4R)-3-hydroxy-1-methylpiperidin-4-yl]chromen-4-one",CN1CC[C@@H]([C@@H](C1)O)C2=C(C=C(C3=C2OC(=CC3=O)C4=CC=CC=C4Cl)O)O,True
+BIIVYFLTOXDAOV,ChEMBL:Thermodynamic equilibrium solubility in water at 120 ug/ml by HPLC analysis,-2.3194,ChEMBL,BIIVYFLTOXDAOV-YVEFUNNKSA-N,"2-(2-chlorophenyl)-5,7-dihydroxy-8-[(3S,4R)-3-hydroxy-1-methylpiperidin-4-yl]chromen-4-one",CN1CC[C@@H]([C@@H](C1)O)C2=C(C=C(C3=C2OC(=CC3=O)C4=CC=CC=C4Cl)O)O,True
+BOKKMPUHQGPITK,ChEMBL:Solubility in water,-3.3492,ChEMBL,BOKKMPUHQGPITK-RUZDIDTESA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] (2R)-3-methyl-2-[(3,5,6-trimethylpyrazin-2-yl)methoxycarbonylamino]butanoate",CC1=C(N=C(C(=N1)C)COC(=O)N[C@H](C(C)C)C(=O)OC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O)C,True
+BPYKTIZUTYGOLE,doi:10.3389/fphar.2020.01012,-7.155,literature_lowdata,BPYKTIZUTYGOLE-IFADSCNNSA-N,"bilirubin (unconjugated, bile pigment)",,False
+BPYKTIZUTYGOLE,structured:2944,-4.813,structured,BPYKTIZUTYGOLE-UHFFFAOYSA-N,Bilirubin,,True
+BSJMWHQBCZFXBR,doi:10.3390/pharmaceutics10020060,-6.263,literature_flav_quin,BSJMWHQBCZFXBR-UHFFFAOYSA-N,atovaquone,,False
+BTLXPCBPYBNQNR,AqSolDB,-4.4213,AqSolDB,BTLXPCBPYBNQNR-UHFFFAOYSA-N,1-hydroxyanthraquinone,O=C1c2ccccc2C(=O)c2c(O)cccc21,True
+BTVYFIMKUHNOBZ,datasets_new:296,-8.3741,datasets_new,BTVYFIMKUHNOBZ-ODRIEIDWSA-N,,,True
+BUZVDBGUSZFEQY,datasets_new:200,-4.7522,datasets_new,BUZVDBGUSZFEQY-SLNHTJRHSA-N,,,True
+CDPVTTUTHBLUJO,ChEMBL:Solubility of the compound in water,-2.0219,ChEMBL,CDPVTTUTHBLUJO-UHFFFAOYSA-J,tetrasodium;[4-[4-oxo-5-[[6-[[4-oxo-7-sulfonatooxy-2-(4-sulfonatooxyphenyl)chromen-5-yl]oxymethyl]-2-pyridinyl]methoxy]-7-sulfonatooxychromen-2-yl]phenyl] sulfate,C1=CC(=NC(=C1)COC2=CC(=CC3=C2C(=O)C=C(O3)C4=CC=C(C=C4)OS(=O)(=O)[O-])OS(=O)(=O)[O-])COC5=CC(=CC6=C5C(=O)C=C(O6)C7=CC=C(C=C7)OS(=O)(=O)[O-])OS(=O)(=O)[O-].[Na+].[Na+].[Na+].[Na+],True
+CDUHALQCNNXEAK,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.6784,ChEMBL,CDUHALQCNNXEAK-UHFFFAOYSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] N,N-di(propan-2-yl)carbamate",CC(C)N(C(C)C)C(=O)OC1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O,True
+CJJNNHQPTBWPRQ,ChEMBL:Solubility in water,-4.5551,ChEMBL,CJJNNHQPTBWPRQ-UHFFFAOYSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] 3,5,6-trimethylpyrazine-2-carboxylate",CC1=C(N=C(C(=N1)C)C(=O)OC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O)C,True
+CLFLZTLBCPAWGZ,ChEMBL:Solubility in Hanks balanced salt solution at 1 mg after 24 hrs,-4.9208,ChEMBL,CLFLZTLBCPAWGZ-CQSZACIVSA-N,"[2-acetyloxy-5-(3,5,7-triacetyloxy-4-oxochromen-2-yl)phenyl] (2R)-2-[(2-methylpropan-2-yl)oxycarbonylamino]propanoate",C[C@H](C(=O)OC1=C(C=CC(=C1)C2=C(C(=O)C3=C(O2)C=C(C=C3OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C)NC(=O)OC(C)(C)C,True
+CLSKPUZARHHYIQ,ChEMBL:Aqueous solubility of the compound in water after 2 days by HPLC analysis,-0.8178,ChEMBL,CLSKPUZARHHYIQ-WPJJKDECSA-N,"3-bromo-7-[(2S,3R,4S,5S,6R)-4,5-dihydroxy-6-(hydroxymethyl)-3-[(2S,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxyoxan-2-yl]oxy-5-hydroxy-2-(4-hydroxyphenyl)chromen-4-one",C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@@H]2[C@H]([C@@H]([C@H](O[C@H]2OC3=CC(=C4C(=C3)OC(=C(C4=O)Br)C5=CC=C(C=C5)O)O)CO)O)O)O)O)O,True
+CMDAFIAGTOCRGL,ChEMBL:Aqueous solubility of the compound in saline equilibrating for 24 hrs by HPLC an,-4.7984,ChEMBL,CMDAFIAGTOCRGL-UHFFFAOYSA-N,Calothrixin A,C1=CC=C2C(=C1)C3=C(N2)C(=O)C4=C(C3=O)C=[N+](C5=CC=CC=C54)[O-],True
+CRDNMYFJWFXOCH,ChEMBL:Aqueous solubility of the compound by HPLC analysis,-5.4187,ChEMBL,CRDNMYFJWFXOCH-YPKPFQOOSA-N,,O=C1Nc2ccccc2/C1=C1/Nc2ccccc2C1=O,True
+CSFWPUWCSPOLJW,ChEMBL:Solubility in water was determined,-2.8344,ChEMBL,CSFWPUWCSPOLJW-UHFFFAOYSA-N,lawsone,O=C1C=C(O)C(=O)c2ccccc21,True
+CSFWPUWCSPOLJW,datasets_inS:774,0.707,datasets_inS,CSFWPUWCSPOLJW-UHFFFAOYSA-N,,,True
+CSTRBRUZBLYKBT,ChEMBL:Aqueous solubility in water incubated at 25 degC for 24 hrs by HPLC analysis,-0.9709,ChEMBL,CSTRBRUZBLYKBT-HXUWFJFHSA-N,"2-[4-[(2R)-2-hydroxy-3-piperidin-1-ylpropoxy]-3,5-dimethylphenyl]-5,7-dimethoxychromen-4-one",CC1=CC(=CC(=C1OC[C@@H](CN2CCCCC2)O)C)C3=CC(=O)C4=C(O3)C=C(C=C4OC)OC,True
+CVVZABUIWLZWGV,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.5856,ChEMBL,CVVZABUIWLZWGV-UHFFFAOYSA-N,"2-[4-[2-(dimethylamino)ethoxy]phenyl]-5,6,7-trihydroxychromen-4-one",CN(C)CCOC1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O,True
+CWPGNVFCJOPXFB,datasets_new:304,-4.1242,datasets_new,CWPGNVFCJOPXFB-UHFFFAOYSA-N,,,True
+CXUDYUAPKWNMAJ,ChEMBL:Solubility in water,-5.9922,ChEMBL,CXUDYUAPKWNMAJ-UHFFFAOYSA-N,"2-(2,6-dioxopiperidin-3-yl)-4-[6-[4-[3-(6,7,10-trimethoxy-4-oxobenzo[h]chromen-2-yl)phenyl]triazol-1-yl]hexoxy]isoindole-1,3-dione",COC1=C2C(=CC3=C(C2=C(C=C1)OC)OC(=CC3=O)C4=CC(=CC=C4)C5=CN(N=N5)CCCCCCOC6=CC=CC7=C6C(=O)N(C7=O)C8CCC(=O)NC8=O)OC,True
+DANYIYRPLHHOCZ,doi:10.3389/fphar.2020.607796,-7.638,literature_flav_quin,DANYIYRPLHHOCZ-UHFFFAOYSA-N,acacetin,,False
+DANYIYRPLHHOCZ,doi:10.1080/13880209.2023.2207597,-6.645,literature_flav_quin,DANYIYRPLHHOCZ-UHFFFAOYSA-N,acacetin,,True
+DCYOADKBABEMIQ,doi:10.3390/ijms21062217,-3.19,literature_flav_quin,DCYOADKBABEMIQ-OWMUPTOHSA-N,myricitrin,,False
+DEZFNHCVIZBHBI,datasets_new:308,-8.8892,datasets_new,DEZFNHCVIZBHBI-ZHACJKMWSA-N,,,True
+DGQLVPJVXFOQEV,datasets_inS:776,-2.714,datasets_inS,DGQLVPJVXFOQEV-NGOCYOHBSA-N,,,True
+DGQLVPJVXFOQEV,doi:https://pubchem.ncbi.nlm.nih.gov/compound/10255083,-2.692,literature_lowdata,DGQLVPJVXFOQEV-JNVSTXMASA-N,carminic acid,,False
+DGQLVPJVXFOQEV,AqSolDB,-2.5784,AqSolDB,DGQLVPJVXFOQEV-JNVSTXMASA-N,carminic acid,Cc1c(C(=O)O)c(O)cc2c1C(=O)c1c(O)c([C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)c(O)c(O)c1C2=O,True
+DJSISFGPUUYILV,ChEMBL:Aqueous solubility of the compound by UV-Vis spectrophotometric analysis,-5.1232,ChEMBL,DJSISFGPUUYILV-ZFORQUDYSA-N,"(2S,3S,4S,5R,6S)-6-[5,6-dihydroxy-2-(4-hydroxyphenyl)-4-oxochromen-7-yl]oxy-3,4,5-trihydroxyoxane-2-carboxylic acid",C1=CC(=CC=C1C2=CC(=O)C3=C(C(=C(C=C3O2)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)C(=O)O)O)O)O)O)O)O,True
+DJSISFGPUUYILV,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.783,ChEMBL,DJSISFGPUUYILV-ZFORQUDYSA-N,"(2S,3S,4S,5R,6S)-6-[5,6-dihydroxy-2-(4-hydroxyphenyl)-4-oxochromen-7-yl]oxy-3,4,5-trihydroxyoxane-2-carboxylic acid",C1=CC(=CC=C1C2=CC(=O)C3=C(C(=C(C=C3O2)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)C(=O)O)O)O)O)O)O)O,True
+DJSISFGPUUYILV,doi:10.1016/j.ejps.2006.07.007,-4.507,literature_r1,DJSISFGPUUYILV-ZFORQUDYSA-N,scutellarin,,True
+DJSISFGPUUYILV,doi:10.3390/molecules29030586,-4.441,literature_flav_quin,DJSISFGPUUYILV-ZFORQUDYSA-N,scutellarin,,False
+DJSISFGPUUYILV,doi:10.3390/molecules18010545,-3.845,literature_flav_quin,DJSISFGPUUYILV-ZFORQUDYSA-N,scutellarin,,True
+DJSISFGPUUYILV,doi:10.1080/10717544.2020.1856223,-3.461,literature_flav_quin,DJSISFGPUUYILV-ZFORQUDYSA-N,scutellarin,,True
+DPHUWDIXHNQOSY,ChEMBL:Aqueous solubility of the compound in water at 2 mg after 24 hrs by HPLC analysi,-4.2041,ChEMBL,DPHUWDIXHNQOSY-UHFFFAOYSA-N,Napabucasin,CC(=O)C1=CC2=C(O1)C(=O)C1=CC=CC=C1C2=O,True
+DTIKWHQPZZTVNN,ChEMBL:Solubility in water,-5.6912,ChEMBL,DTIKWHQPZZTVNN-UHFFFAOYSA-N,"2-(2,6-dioxopiperidin-3-yl)-4-[6-[5-[3-(6,7,10-trimethoxy-4-oxobenzo[h]chromen-2-yl)phenyl]triazol-1-yl]hexoxy]isoindole-1,3-dione",COC1=C2C(=CC3=C(C2=C(C=C1)OC)OC(=CC3=O)C4=CC(=CC=C4)C5=CN=NN5CCCCCCOC6=CC=CC7=C6C(=O)N(C7=O)C8CCC(=O)NC8=O)OC,True
+DXDRHHKMWQZJHT,doi:10.3390/ijms160817999,-4.932,literature_flav_quin,DXDRHHKMWQZJHT-FPYGCLRLSA-N,isoliquiritigenin,,True
+DXDRHHKMWQZJHT,doi:10.3389/fchem.2022.930297,-4.866,literature_flav_quin,DXDRHHKMWQZJHT-FPYGCLRLSA-N,isoliquiritigenin,,True
+DXDRHHKMWQZJHT,doi:10.3390/bioengineering9080382,-4.836,literature_flav_quin,DXDRHHKMWQZJHT-FPYGCLRLSA-N,isoliquiritigenin,,False
+DXDRHHKMWQZJHT,datasets_inS:779,-3.047,datasets_inS,DXDRHHKMWQZJHT-FPYGCLRLSA-N,,,True
+DZUGQKPXLVAAFM,ChEMBL:Solubility of the compound in water by UV-visible spectrophotometry,-5.0985,ChEMBL,DZUGQKPXLVAAFM-UHFFFAOYSA-N,"8-[[di(propan-2-yl)amino]methyl]-5,6,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",CC(C)N(CC1=C(C(=C(C2=C1OC(=CC2=O)C3=CC=C(C=C3)O)O)O)O)C(C)C,True
+FCDLCPWAQCPTKC,doi:10.3389/fphar.2026.1798385,-4.114,literature_lowdata,FCDLCPWAQCPTKC-UHFFFAOYSA-N,rhein,,True
+FCDLCPWAQCPTKC,ChEMBL:Aqueous solubility of the compound in water after 48 hrs by UV spectrophotometer,-3.7947,ChEMBL,FCDLCPWAQCPTKC-UHFFFAOYSA-N,Rhein,O=C(O)c1cc(O)c2c(c1)C(=O)c1cccc(O)c1C2=O,True
+FDSDTBUPSURDBL,doi:10.2903/j.efsa.2025.9133,-7.028,literature_lowdata,FDSDTBUPSURDBL-DKLMTRRASA-N,canthaxanthin,,True
+FFNDMZIBVDSQFI,doi:10.1021/je900851k,-4.525946477210976,thermoml,FFNDMZIBVDSQFI-UHFFFAOYSA-N,"3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)chromenylium chloride",,True
+FFWOKTFYGVYKIR,doi:10.3390/molecules27041204,-3.514,literature_flav_quin,FFWOKTFYGVYKIR-UHFFFAOYSA-N,physcion,,False
+FGPJTMCJNPRZGF,datasets_new:317,-3.3393,datasets_new,FGPJTMCJNPRZGF-JXMROGBWSA-N,,,True
+FHNRZEKSEJJZJK,ChEMBL:Solubility in Hanks balanced salt solution at 1 mg after 24 hrs,-6.3979,ChEMBL,FHNRZEKSEJJZJK-UHFFFAOYSA-N,"[2-acetyloxy-5-(3,5,7-triacetyloxy-4-oxochromen-2-yl)phenyl] 4-[(2-methylpropan-2-yl)oxycarbonylamino]benzoate",CC(=O)OC1=C(C=C(C=C1)C2=C(C(=O)C3=C(O2)C=C(C=C3OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C4=CC=C(C=C4)NC(=O)OC(C)(C)C,True
+FMZXFFXOKZSIMV,ChEMBL:Aqueous solubility of the compound in water after 2 days by HPLC analysis,-5.0474,ChEMBL,FMZXFFXOKZSIMV-NNFRCGBISA-N,"3,5-dihydroxy-2-(3-hydroxy-4-methoxyphenyl)-7-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-[[(2R,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxymethyl]oxan-2-yl]oxychromen-4-one",C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=CC(=C4C(=C3)OC(=C(C4=O)O)C5=CC(=C(C=C5)OC)O)O)O)O)O)O)O)O,True
+FNSJDKLLKFGYFJ,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.6404,ChEMBL,FNSJDKLLKFGYFJ-UHFFFAOYSA-N,"2-[4-[3-(dimethylamino)propoxy]phenyl]-5,6,7-trihydroxychromen-4-one",CN(C)CCCOC1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O,True
+FRASJONUBLZVQX,datasets_inS:741,-3.248,datasets_inS,FRASJONUBLZVQX-UHFFFAOYSA-N,,,True
+FRASJONUBLZVQX,datasets_inS:780,-2.811,datasets_inS,FRASJONUBLZVQX-UHFFFAOYSA-N,,,True
+FRASJONUBLZVQX,structured:2776,-1.655,structured,FRASJONUBLZVQX-UHFFFAOYSA-N,"1,4-Naphthoquinone",,True
+FXNFHKRTJBSTCS,ChEMBL:Water solubility of the compound by shake flask method,-6.2557,ChEMBL,FXNFHKRTJBSTCS-UHFFFAOYSA-N,"5,6,7-trihydroxy-2-phenylchromen-4-one",C1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O,True
+FXNFHKRTJBSTCS,doi:10.3762/bjoc.16.9,-5.2115,literature_flav_quin,FXNFHKRTJBSTCS-UHFFFAOYSA-N,baicalein,,True
+FXNFHKRTJBSTCS,datasets_inS:742,-4.699,datasets_inS,FXNFHKRTJBSTCS-UHFFFAOYSA-N,,,True
+FXNFHKRTJBSTCS,doi:10.1016/j.fitote.2018.06.018,-4.206,literature_r1,FXNFHKRTJBSTCS-UHFFFAOYSA-N,baicalein,,True
+FXNFHKRTJBSTCS,doi:10.3390/biomedicines13071597,-3.839,literature_flav_quin,FXNFHKRTJBSTCS-UHFFFAOYSA-N,baicalein,,False
+FXNFHKRTJBSTCS,doi:10.3390/molecules22050776,-3.716,literature_flav_quin,FXNFHKRTJBSTCS-UHFFFAOYSA-N,baicalein,,False
+FXNFHKRTJBSTCS,doi:10.1016/j.apsb.2020.06.005,-3.551,literature_flav_quin,FXNFHKRTJBSTCS-UHFFFAOYSA-N,baicalein,,False
+FXNFHKRTJBSTCS,doi:10.3390/molecules21060703,-3.478,literature_flav_quin,FXNFHKRTJBSTCS-UHFFFAOYSA-N,baicalein,,False
+FXNFHKRTJBSTCS,doi:10.1039/d6ra01533f,-3.432,literature_flav_quin,FXNFHKRTJBSTCS-UHFFFAOYSA-N,baicalein,,False
+FXNFHKRTJBSTCS,doi:10.3390/pharmaceutics14030588,-3.189,literature_flav_quin,FXNFHKRTJBSTCS-UHFFFAOYSA-N,baicalein,,False
+FYXKXZFTZBYYNP,structured:2483,-3.427,structured,FYXKXZFTZBYYNP-UHFFFAOYSA-N,2-Methyl-1-nitroanthraquinone,,True
+GCDBEYOJCZLKMC,datasets_inS:823,-5.31,datasets_inS,GCDBEYOJCZLKMC-UHFFFAOYSA-N,,,True
+GEFCCMOBNZEMSQ,ChEMBL:Solubility in water,-2.826,ChEMBL,GEFCCMOBNZEMSQ-OAHLLOKOSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] (2R)-2-[(3,5,6-trimethylpyrazin-2-yl)methoxycarbonylamino]propanoate",CC1=C(N=C(C(=N1)C)COC(=O)N[C@H](C)C(=O)OC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O)C,True
+GFDQFAHLYHQQLT,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.4375,ChEMBL,GFDQFAHLYHQQLT-UHFFFAOYSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] 4-methylpiperazine-1-carboxylate",CN1CCN(CC1)C(=O)OC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O,True
+GGFFBRRZAKLGFX,datasets_inS:824,-4.47,datasets_inS,GGFFBRRZAKLGFX-UHFFFAOYSA-N,,,True
+GJCHQJDEYFYWER,structured:2862,-3.519,structured,GJCHQJDEYFYWER-UHFFFAOYSA-N,"1,8-Dihydroxy-4,5-dinitroanthraquinone",,True
+GMGIWEZSKCNYSW,doi:10.1016/j.jfoodeng.2010.04.001,-5.109,literature_r1,GMGIWEZSKCNYSW-UHFFFAOYSA-N,quercetin dihydrate,,True
+GMGIWEZSKCNYSW,doi:10.1039/d4ra08796h,-4.985,literature_r1,GMGIWEZSKCNYSW-UHFFFAOYSA-N,quercetin dihydrate,,True
+GPGOCTLAUAHUQO,ChEMBL:Aqueous solubility of the compound,-2.4052,ChEMBL,GPGOCTLAUAHUQO-UHFFFAOYSA-N,3-hydroxy-2-(4-hydroxyphenyl)chromen-4-one,C1=CC=C2C(=C1)C(=O)C(=C(O2)C3=CC=C(C=C3)O)O,True
+GRKNNYPOHUUKPG,ChEMBL:Aqueous solubility at pH. 4,-4.581,ChEMBL,GRKNNYPOHUUKPG-UHFFFAOYSA-N,"[2-(3,4-dimethoxyphenyl)-5,7-dimethoxy-4-oxochromen-3-yl] 2-(4-phenylphenyl)acetate",COC1=C(C=C(C=C1)C2=C(C(=O)C3=C(O2)C=C(C=C3OC)OC)OC(=O)CC4=CC=C(C=C4)C5=CC=CC=C5)OC,True
+GUEIZVNYDFNHJU,structured:2177,-6.4,structured,GUEIZVNYDFNHJU-UHFFFAOYSA-N,"1,4-Dihydroxyanthracene-9,10-dione",,True
+GUEIZVNYDFNHJU,datasets_inS:784,-6.326,datasets_inS,GUEIZVNYDFNHJU-UHFFFAOYSA-N,,,True
+GUEIZVNYDFNHJU,AqSolDB,-6.2534935167,AqSolDB,GUEIZVNYDFNHJU-UHFFFAOYSA-N,quinizarin,O=C1c2ccccc2C(=O)c2c(O)ccc(O)c21,True
+GVJBRCDEFJJHLG,ChEMBL:Solubility in Hanks balanced salt solution at 1 mg after 24 hrs,-5.4089,ChEMBL,GVJBRCDEFJJHLG-UHFFFAOYSA-N,"[2-acetyloxy-5-(3,5,7-triacetyloxy-4-oxochromen-2-yl)phenyl] 6-[(2-methylpropan-2-yl)oxycarbonylamino]hexanoate",CC(=O)OC1=C(C=C(C=C1)C2=C(C(=O)C3=C(O2)C=C(C=C3OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)CCCCCNC(=O)OC(C)(C)C,True
+GVKKJJOMQCNPGB,doi:10.2147/dddt.s494555,-4.482,literature_flav_quin,GVKKJJOMQCNPGB-JTQLQIEISA-N,cryptotanshinone,,False
+GZSOSUNBTXMUFQ,structured:2542,-7.506,structured,GZSOSUNBTXMUFQ-UHFFFAOYSA-N,Diosmin,,True
+GZSOSUNBTXMUFQ,doi:10.1016/j.fochx.2024.101237,-6.052,literature_flav_quin,GZSOSUNBTXMUFQ-YFAPSIMESA-N,diosmin,,False
+GZSOSUNBTXMUFQ,ChEMBL:Aqueous solubility of the compound in water after 2 days by HPLC analysis,-5.7051,ChEMBL,GZSOSUNBTXMUFQ-YFAPSIMESA-N,"5-hydroxy-2-(3-hydroxy-4-methoxyphenyl)-7-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-[[(2R,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxymethyl]oxan-2-yl]oxychromen-4-one",C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=CC(=C4C(=C3)OC(=CC4=O)C5=CC(=C(C=C5)OC)O)O)O)O)O)O)O)O,True
+GZSOSUNBTXMUFQ,datasets_new:142,-4.51,datasets_new,GZSOSUNBTXMUFQ-YFAPSIMESA-N,,,True
+GZSOSUNBTXMUFQ,datasets_new:204,-4.0728,datasets_new,GZSOSUNBTXMUFQ-YFAPSIMESA-N,,,True
+HENINOYGWAYZHM,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.6474,ChEMBL,HENINOYGWAYZHM-UHFFFAOYSA-N,"2-[4-[2-(diethylamino)ethoxy]phenyl]-5,6,7-trihydroxychromen-4-one",CCN(CC)CCOC1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O,True
+HKFAFUVIDPFDQW,ChEMBL:Aqueous solubility of compound after 24 hrs by HPLC analysis,-6.747,ChEMBL,HKFAFUVIDPFDQW-UHFFFAOYSA-N,"[7-hydroxy-3-(2-hydroxybenzoyl)oxy-4-oxo-2-(3,4,5-trihydroxyphenyl)chromen-5-yl] 2-hydroxybenzoate",C1=CC=C(C(=C1)C(=O)OC2=CC(=CC3=C2C(=O)C(=C(O3)C4=CC(=C(C(=C4)O)O)O)OC(=O)C5=CC=CC=C5O)O)O,True
+HRGUSFBJBOKSML,doi:10.1016/j.jct.2015.04.037,-7.110754338499008,thermoml,HRGUSFBJBOKSML-UHFFFAOYSA-N,tricin,,True
+HRHKSTOGXBBQCB,datasets_new:241,-1.2184,datasets_new,HRHKSTOGXBBQCB-VFWICMBZSA-N,,,True
+HZKFHDXTSAYOSN,datasets_new:331,-3.3903,datasets_new,HZKFHDXTSAYOSN-UHFFFAOYSA-N,,,True
+IDWRZXABQHIHJA,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.6496,ChEMBL,IDWRZXABQHIHJA-UHFFFAOYSA-N,"N,N-diethyl-2-[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenoxy]acetamide",CCN(CC)C(=O)COC1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O,True
+IEQIEDJGQAUEQZ,structured:2891,-7.988,structured,IEQIEDJGQAUEQZ-UHFFFAOYSA-N,"((2,2',2''-(29H,31H-Phthalocyaninetriyltris(methylene))tris(1H-isoindole-1,3(2H)-dionato))(2-)-N29,N30,N31,N32)copper",,True
+IEQIEDJGQAUEQZ,structured:2865,-6.757,structured,IEQIEDJGQAUEQZ-UHFFFAOYSA-N,"Cobalt, [29H,31H-phthalocyaninato(2-)-.kappa.N29,.kappa.N30,.kappa.N31,.kappa.N32]-, (SP-4-1)-",,True
+IEQIEDJGQAUEQZ,structured:2892,-5.364,structured,IEQIEDJGQAUEQZ-UHFFFAOYSA-N,"Cuprate(1-), (29H,31H-phthalocyanine-C-sulfonato(2-)-kappaN29,kappaN30,kappaN31,kappaN32)-, hydrogen, compd. with (9Z)-9-octadecen-1-amine (1:1:1",,True
+IEQIEDJGQAUEQZ,structured:2898,-3.286,structured,IEQIEDJGQAUEQZ-UHFFFAOYSA-N,"Cuprate(3-), (29H,31H-phthalocyanine-C,C,C-trisulfonato(5-)-kappaN29,kappaN30,kappaN31,kappaN32)-, hydrogen, compd. with N,N'-bis(2-methylphenyl)guanidine (1:3:3)",,True
+IHFBPDAQLQOCBX,ChEMBL:Aqueous solubility of compound by UV spectroscopy method,-4.2917,ChEMBL,IHFBPDAQLQOCBX-UHFFFAOYSA-N,"5,7-dihydroxy-2-(4-hydroxyphenyl)-6-methoxychromen-4-one",COC1=C(C2=C(C=C1O)OC(=CC2=O)C3=CC=C(C=C3)O)O,True
+IKGXIBQEEMLURG,doi:10.1016/j.foodchem.2017.02.057,-4.595,literature_r1,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,True
+IKGXIBQEEMLURG,doi:10.3390/pharmaceutics18101230,-3.831,literature_flav_quin,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,False
+IKGXIBQEEMLURG,doi:10.1021/acsomega.5c01101,-3.733,literature_flav_quin,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,True
+IKGXIBQEEMLURG,doi:10.1007/s00894-018-3700-1,-3.707,literature_flav_quin,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,False
+IKGXIBQEEMLURG,doi:10.1007/s10847-016-0638-z,-3.672,literature_r1,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,True
+IKGXIBQEEMLURG,doi:10.3390/ph15121507,-3.641,literature_flav_quin,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,False
+IKGXIBQEEMLURG,doi:10.1007/s13318-014-0234-5,-3.618,literature_r1,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,True
+IKGXIBQEEMLURG,doi:10.3390/biom10020233,-3.496,literature_flav_quin,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,True
+IKGXIBQEEMLURG,doi:10.3390/nano12010007,-3.463,literature_flav_quin,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,True
+IKGXIBQEEMLURG,doi:10.1016/j.fluid.2007.07.030,-3.4373355728903503,thermoml,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,True
+IKGXIBQEEMLURG,doi:10.1021/je800816f,-3.4146294678014706,thermoml,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,True
+IKGXIBQEEMLURG,doi:10.1039/d3ra01135f,-0.689,literature_flav_quin,IKGXIBQEEMLURG-NVPNHPEKSA-N,rutin,,True
+IKIIZLYTISPENI,doi:10.3389/fphar.2025.1607919,-4.424,literature_flav_quin,IKIIZLYTISPENI-ZFORQUDYSA-N,baicalin,,False
+IKIIZLYTISPENI,doi:10.3390/ph19111737,-4.349,literature_flav_quin,IKIIZLYTISPENI-ZFORQUDYSA-N,baicalin,,False
+IKIIZLYTISPENI,doi:10.1016/j.jpha.2025.101201,-3.951,literature_flav_quin,IKIIZLYTISPENI-ZFORQUDYSA-N,baicalin,,False
+IKIIZLYTISPENI,doi:10.1007/s43450-021-00182-1,-3.917,literature_flav_quin,IKIIZLYTISPENI-ZFORQUDYSA-N,baicalin,,False
+IKIIZLYTISPENI,doi:10.3389/fphar.2025.1732322,-3.886,literature_flav_quin,IKIIZLYTISPENI-ZFORQUDYSA-N,baicalin,,False
+IKIIZLYTISPENI,doi:10.3390/molecules28093891,-3.854,literature_r1,IKIIZLYTISPENI-ZFORQUDYSA-N,baicalin,,True
+IKIIZLYTISPENI,doi:10.3748/wjg.v28.i26.3047,-3.824,literature_flav_quin,IKIIZLYTISPENI-ZFORQUDYSA-N,baicalin,,False
+IKIIZLYTISPENI,doi:10.3390/molecules23051169,-3.747,literature_flav_quin,IKIIZLYTISPENI-ZFORQUDYSA-N,baicalin,,True
+IKIIZLYTISPENI,doi:10.3390/ijms21062217,-3.691,literature_flav_quin,IKIIZLYTISPENI-ZFORQUDYSA-N,baicalin,,False
+IKIIZLYTISPENI,doi:10.1021/acs.jced.8b01186,-3.3823973042079403,thermoml,IKIIZLYTISPENI-ZFORQUDYSA-N,baicalin,,True
+IKMDFBPHZNJCSN,doi:10.3390/molecules27238140,-6.503,literature_flav_quin,IKMDFBPHZNJCSN-UHFFFAOYSA-N,myricetin,,False
+IKMDFBPHZNJCSN,doi:10.3390/molecules29061287,-6.026,literature_flav_quin,IKMDFBPHZNJCSN-UHFFFAOYSA-N,myricetin,,True
+IKMDFBPHZNJCSN,datasets_inS:730,-5.976,datasets_inS,IKMDFBPHZNJCSN-UHFFFAOYSA-N,,,True
+IKMDFBPHZNJCSN,datasets_inS:786,-5.365,datasets_inS,IKMDFBPHZNJCSN-UHFFFAOYSA-N,,,True
+IKMDFBPHZNJCSN,doi:10.3390/foods9060777,-5.327,literature_flav_quin,IKMDFBPHZNJCSN-UHFFFAOYSA-N,myricetin,,False
+IKMDFBPHZNJCSN,doi:10.3390/ijms21030766,-5.293,literature_r1,IKMDFBPHZNJCSN-UHFFFAOYSA-N,myricetin,,True
+IKMDFBPHZNJCSN,datasets_inS:747,-5.204,datasets_inS,IKMDFBPHZNJCSN-UHFFFAOYSA-N,,,True
+IKMDFBPHZNJCSN,doi:10.3390/pharmaceutics15030906,-5.1405,literature_flav_quin,IKMDFBPHZNJCSN-UHFFFAOYSA-N,myricetin,,True
+IKMDFBPHZNJCSN,doi:10.3390/antiox12020378,-4.804,literature_flav_quin,IKMDFBPHZNJCSN-UHFFFAOYSA-N,myricetin,,False
+IKMDFBPHZNJCSN,doi:10.3390/molecules24203747,-4.506,literature_flav_quin,IKMDFBPHZNJCSN-UHFFFAOYSA-N,myricetin,,True
+IKMDFBPHZNJCSN,doi:10.1016/j.apsb.2018.09.008,-4.393000000000001,literature_r1,IKMDFBPHZNJCSN-UHFFFAOYSA-N,myricetin,,True
+IKMDFBPHZNJCSN,ChEMBL:Aqueous solubility of compound after 24 hrs by HPLC analysis,-4.3566,ChEMBL,IKMDFBPHZNJCSN-UHFFFAOYSA-N,"3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)chromen-4-one",C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O,True
+IKMDFBPHZNJCSN,doi:10.3389/fphar.2025.1493981,-4.283,literature_flav_quin,IKMDFBPHZNJCSN-UHFFFAOYSA-N,myricetin,,False
+IKMDFBPHZNJCSN,doi:10.2147/ijn.s451206,-2.202,literature_flav_quin,IKMDFBPHZNJCSN-UHFFFAOYSA-N,myricetin,,False
+IQPNAANSBPBGFQ,datasets_new:207,-4.9392,datasets_new,IQPNAANSBPBGFQ-UHFFFAOYSA-N,,,True
+IQPNAANSBPBGFQ,doi:10.1111/1751-7915.14095,-4.651,literature_flav_quin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,luteolin,,True
+IQPNAANSBPBGFQ,doi:10.3390/antiox13121530,-4.343,literature_flav_quin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,luteolin,,True
+IQPNAANSBPBGFQ,doi:10.3389/fphar.2026.1768006,-4.068,literature_flav_quin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,luteolin,,False
+IQPNAANSBPBGFQ,doi:10.3390/molecules26247497,-3.98,literature_flav_quin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,luteolin,,True
+IQPNAANSBPBGFQ,doi:10.1021/acsomega.2c06288,-3.855,literature_flav_quin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,luteolin,,False
+IQPNAANSBPBGFQ,doi:10.3389/fphar.2025.1503832,-3.753,literature_flav_quin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,luteolin,,False
+IQPNAANSBPBGFQ,AqSolDB,-3.61,AqSolDB,IQPNAANSBPBGFQ-UHFFFAOYSA-N,"2-(3,4-dihydroxyphenyl)-5,7-dihydroxychromen-4-one",C1=CC(=C(C=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O)O,True
+IQPNAANSBPBGFQ,doi:10.3390/ijms21062217,-3.311,literature_flav_quin,IQPNAANSBPBGFQ-UHFFFAOYSA-N,luteolin,,False
+IWXKDLKUMGGABM,ChEMBL:Aqueous solubility of the compound,-1.9538,ChEMBL,IWXKDLKUMGGABM-LTNRGABZSA-N,"[(4E,8S,9S,10E,12S,13R,14S,16R)-13-hydroxy-21-[(1S,4R)-4-hydroxy-1-methoxy-2-oxopentyl]-8,14,19-trimethoxy-4,10,12,16-tetramethyl-3,20,22-trioxo-2-azabicyclo[16.3.1]docosa-1(21),4,10,18-tetraen-9-yl] carbamate",C[C@H]1C[C@@H]([C@@H]([C@H](/C=C(/[C@@H]([C@H](CC/C=C(/C(=O)NC2=C(C(=O)C(=C(C1)C2=O)OC)[C@@H](C(=O)C[C@@H](C)O)OC)\\C)OC)OC(=O)N)\\C)C)O)OC,True
+IYRMWMYZSQPJKC,datasets_new:208,-7.3922,datasets_new,IYRMWMYZSQPJKC-UHFFFAOYSA-N,,,True
+IYRMWMYZSQPJKC,doi:10.3390/ijms252312492,-5.444,literature_r1,IYRMWMYZSQPJKC-UHFFFAOYSA-N,kaempferol,,True
+IYRMWMYZSQPJKC,doi:10.3390/ph14090837,-3.404,literature_flav_quin,IYRMWMYZSQPJKC-UHFFFAOYSA-N,kaempferol,,False
+IYRMWMYZSQPJKC,doi:10.3390/antiox12020378,-3.201,literature_flav_quin,IYRMWMYZSQPJKC-UHFFFAOYSA-N,kaempferol,,False
+JCUTYNBHJZTKIY,ChEMBL:Aqueous solubility of the compound by HPLC analysis,-1.4987,ChEMBL,JCUTYNBHJZTKIY-UHFFFAOYSA-N,"5,7-dimethoxy-2-[4-(2-pyrrolidin-1-ylethoxy)phenyl]chromen-4-one;hydrochloride",COC1=CC2=C(C(=C1)OC)C(=O)C=C(O2)C3=CC=C(C=C3)OCCN4CCCC4.Cl,True
+JGPMMRGNQUBGND,doi:10.1007/s13346-022-01182-x,-4.656,literature_flav_quin,JGPMMRGNQUBGND-UHFFFAOYSA-N,idebenone,,True
+JGPMMRGNQUBGND,ChEMBL:Solubility of the compound in water,-4.6271,ChEMBL,JGPMMRGNQUBGND-UHFFFAOYSA-N,idebenone,COC1=C(OC)C(=O)C(CCCCCCCCCCO)=C(C)C1=O,True
+JGPMMRGNQUBGND,doi:10.3390/molecules22060887,-4.433,literature_flav_quin,JGPMMRGNQUBGND-UHFFFAOYSA-N,idebenone,,True
+JKHRCGUTYDNCLE,datasets_new:149,-4.527,datasets_new,JKHRCGUTYDNCLE-UHFFFAOYSA-O,,,True
+JKHRCGUTYDNCLE,datasets_new:209,-4.4903,datasets_new,JKHRCGUTYDNCLE-UHFFFAOYSA-O,,,True
+JKHRCGUTYDNCLE,datasets_new:338,-4.4557,datasets_new,JKHRCGUTYDNCLE-UHFFFAOYSA-O,,,True
+JKQXZKUSFCKOGQ,doi:10.1186/s40643-021-00415-0,-4.655,literature_lowdata,JKQXZKUSFCKOGQ-QAYBQHTQSA-N,zeaxanthin,,False
+JMDULECOHIXMNX,ChEMBL:Aqueous solubility,-7.1108,ChEMBL,JMDULECOHIXMNX-QWZLPWOZSA-N,"(2S)-1-[(4S)-2-[2-[(18S,25S)-35-[hydroxy(phenyl)methyl]-28-(methoxymethyl)-21-methyl-18-[2-(methylamino)-2-oxoethyl]-16,23,30,33-tetraoxo-25-propan-2-yl-3,13,20,27,37-pentathia-7,17,24,31,34,39,40,41,42,43-decazaheptacyclo[34.2.1.12,5.112,15.119,22.126,29.06,11]tritetraconta-1(38),2(43),4,6(11),7,9,12(42),14,19(41),21,26(40),28,36(39)-tridecaen-8-yl]-1,3-thiazol-4-yl]-4,5-dihydro-1,3-oxazole-4-carbonyl]pyrrolidine-2-carboxamide",CC1=C2C(=O)N[C@H](C3=NC(=C(S3)COC)C(=O)NCC(=O)NC(C4=NC(=CS4)C5=NC(=CS5)C6=C(C=CC(=N6)C7=NC(=CS7)C8=N[C@@H](CO8)C(=O)N9CCC[C@H]9C(=O)N)C3=NC(=CS3)C(=O)N[C@H](C(=N2)S1)CC(=O)NC)C(C1=CC=CC=C1)O)C(C)C,True
+JPUKWEQWGBDDQB,doi:10.3390/ijms19103120,-4.201,literature_flav_quin,JPUKWEQWGBDDQB-QSOFNFLRSA-N,astragalin,,True
+JQUHMSXLZZWRHU,ChEMBL:Solubility in Hanks balanced salt solution at 1 mg after 24 hrs,-5.9586,ChEMBL,JQUHMSXLZZWRHU-UHFFFAOYSA-N,"[2-acetyloxy-4-(3,5,7-triacetyloxy-4-oxochromen-2-yl)phenyl] acetate",CC(=O)OC1=C(C=C(C=C1)C2=C(C(=O)C3=C(O2)C=C(C=C3OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C,True
+JSFUMBWFPQSADC,datasets_inS:657,-6.952,datasets_inS,JSFUMBWFPQSADC-UHFFFAOYSA-N,,,True
+JTGPKNQWLUXLDF,ChEMBL:Solubility in Hanks balanced salt solution at 1 mg after 24 hrs,-5.6021,ChEMBL,JTGPKNQWLUXLDF-UHFFFAOYSA-N,"[2-acetyloxy-5-(3,5,7-triacetyloxy-4-oxochromen-2-yl)phenyl] 4-[(2-methylpropan-2-yl)oxycarbonylamino]butanoate",CC(=O)OC1=C(C=C(C=C1)C2=C(C(=O)C3=C(O2)C=C(C=C3OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)CCCNC(=O)OC(C)(C)C,True
+JVXZRQGOGOXCEC,ChEMBL:Solubility of the compound in water by UV-visible spectrophotometry,-5.158,ChEMBL,JVXZRQGOGOXCEC-UHFFFAOYSA-N,"5,6,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",C1=CC(=CC=C1C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O)O,True
+JVXZRQGOGOXCEC,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.621,ChEMBL,JVXZRQGOGOXCEC-UHFFFAOYSA-N,"5,6,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",C1=CC(=CC=C1C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O)O,True
+JVXZRQGOGOXCEC,ChEMBL:Solubility in water,-4.2984,ChEMBL,JVXZRQGOGOXCEC-UHFFFAOYSA-N,"5,6,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",C1=CC(=CC=C1C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O)O,True
+KAZSKMJFUPEHHW,doi:10.18632/oncotarget.22387,-3.396,literature_flav_quin,KAZSKMJFUPEHHW-DHZHZOJOSA-N,licochalcone A,,True
+KBPHJBAIARWVSC,doi:10.3390/foods13132029,-6.34,literature_r1,KBPHJBAIARWVSC-RGZFRNHPSA-N,lutein,,True
+KBPHJBAIARWVSC,doi:10.1016/j.foodres.2017.04.021,-6.007,literature_r1,KBPHJBAIARWVSC-RGZFRNHPSA-N,lutein,,True
+KBPHJBAIARWVSC,doi:10.3389/fphar.2022.905059,-5.186,literature_lowdata,KBPHJBAIARWVSC-RGZFRNHPSA-N,lutein,,True
+KEQHJBNSCLWCAE,doi:10.18632/oncotarget.17206,-2.516,literature_flav_quin,KEQHJBNSCLWCAE-UHFFFAOYSA-N,thymoquinone,,False
+KEQHJBNSCLWCAE,datasets_inS:731,-2.34,datasets_inS,KEQHJBNSCLWCAE-UHFFFAOYSA-N,,,True
+KEQHJBNSCLWCAE,doi:10.15171/apb.2019.025,-2.215,literature_flav_quin,KEQHJBNSCLWCAE-UHFFFAOYSA-N,thymoquinone,,False
+KETQAJRQOHHATG,structured:2779,-2.199,structured,KETQAJRQOHHATG-UHFFFAOYSA-N,"1,2-Naphthoquinone",,True
+KFKRXESVMDBTNQ,datasets_new:340,-8.0826,datasets_new,KFKRXESVMDBTNQ-UHFFFAOYSA-N,,,True
+KHUFHLFHOQVFGB,datasets_new:152,-5.872,datasets_new,KHUFHLFHOQVFGB-UHFFFAOYSA-N,,,True
+KKZJGLLVHKMTCM,datasets_inS:658,-1.839,datasets_inS,KKZJGLLVHKMTCM-UHFFFAOYSA-N,,,True
+KLLIVCPQDTYMLC,AqSolDB,-7.04,AqSolDB,KLLIVCPQDTYMLC-HDJSIYSDSA-N,buparvaquone,CC(C)(C)[C@H]1CC[C@H](CC2=C(O)C(=O)c3ccccc3C2=O)CC1,True
+KLYNMACTAOTXAE,ChEMBL:Aqueous solubility of the compound,-0.2767,ChEMBL,KLYNMACTAOTXAE-UHFFFAOYSA-L,disodium;[2-(4-hydroxyphenyl)-4-oxochromen-3-yl] phosphate,C1=CC=C2C(=C1)C(=O)C(=C(O2)C3=CC=C(C=C3)O)OP(=O)([O-])[O-].[Na+].[Na+],True
+KMOUJOKENFFTPU,doi:10.3390/antiox13121530,-3.797,literature_flav_quin,KMOUJOKENFFTPU-QNDFHXLGSA-N,apigetrin,,True
+KQPYUDDGWXQXHS,doi:10.3390/cells15212002,-3.639,literature_lowdata,KQPYUDDGWXQXHS-UHFFFAOYSA-N,juglone,,False
+KQPYUDDGWXQXHS,datasets_new:345,-1.5316,datasets_new,KQPYUDDGWXQXHS-UHFFFAOYSA-N,,,True
+KSFOVUSSGSKXFI,datasets_new:346,-3.5224,datasets_new,KSFOVUSSGSKXFI-UHFFFAOYSA-N,,,True
+KUCQYCKVKVOKAY,datasets_new:433,-6.07,datasets_new,KUCQYCKVKVOKAY-UHFFFAOYSA-N,,,True
+KUCQYCKVKVOKAY,AqSolDB,-5.931,AqSolDB,KUCQYCKVKVOKAY-CTYIDZIISA-N,atovaquone,O=C1C(O)=C([C@H]2CC[C@H](c3ccc(Cl)cc3)CC2)C(=O)c2ccccc21,True
+KZNIFHPLKGYRTM,doi:10.3390/pharmaceutics17091220,-5.639,literature_flav_quin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,apigenin,,False
+KZNIFHPLKGYRTM,doi:10.3390/ijms26178126,-5.543,literature_flav_quin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,apigenin,,True
+KZNIFHPLKGYRTM,doi:10.3390/antiox13121530,-5.353,literature_flav_quin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,apigenin,,True
+KZNIFHPLKGYRTM,datasets_inS:790,-5.311,datasets_inS,KZNIFHPLKGYRTM-UHFFFAOYSA-N,,,True
+KZNIFHPLKGYRTM,datasets_inS:732,-5.222,datasets_inS,KZNIFHPLKGYRTM-UHFFFAOYSA-N,,,True
+KZNIFHPLKGYRTM,doi:10.3390/pharmaceutics18111487,-5.199,literature_flav_quin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,apigenin,,False
+KZNIFHPLKGYRTM,ChEMBL:Aqueous solubility of the compound by HPLC analysis,-5.0973,ChEMBL,KZNIFHPLKGYRTM-UHFFFAOYSA-N,"5,7-dihydroxy-2-(4-hydroxyphenyl)chromen-4-one",C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O,True
+KZNIFHPLKGYRTM,doi:10.1021/je1001208,-4.255427076696298,literature_r1,KZNIFHPLKGYRTM-UHFFFAOYSA-N,apigenin,,True
+KZNIFHPLKGYRTM,doi:10.3390/ijms21062217,-4.228,literature_flav_quin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,apigenin,,False
+KZNIFHPLKGYRTM,doi:10.1080/10717544.2017.1344333,-3.532,literature_flav_quin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,apigenin,,True
+KZNIFHPLKGYRTM,doi:10.3390/biomedicines9070737,-2.301,literature_flav_quin,KZNIFHPLKGYRTM-UHFFFAOYSA-N,apigenin,,False
+LCAWNFIFMLXZPQ,datasets_inS:791,-2.651,datasets_inS,LCAWNFIFMLXZPQ-UHFFFAOYSA-N,,,True
+LCNDCOGCFKDSAX,ChEMBL:Solubility in water,-2.849,ChEMBL,LCNDCOGCFKDSAX-SSOJOUAXSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] (2S)-2-[[(2R)-3-methyl-2-[(3,5,6-trimethylpyrazine-2-carbonyl)amino]butanoyl]amino]propanoate",CC1=C(N=C(C(=N1)C)C(=O)N[C@H](C(C)C)C(=O)N[C@@H](C)C(=O)OC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O)C,True
+LGMBNMVXESGKNH,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.6409,ChEMBL,LGMBNMVXESGKNH-UHFFFAOYSA-N,"5,6,7-trihydroxy-2-[4-(2-morpholin-4-yl-2-oxoethoxy)phenyl]chromen-4-one",C1COCCN1C(=O)COC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O,True
+LKOJGSWUMISDOF,datasets_new:351,-5.29,datasets_new,LKOJGSWUMISDOF-UHFFFAOYSA-N,,,True
+LPGAAUZJQIRAAG,ChEMBL:Aqueous solubility of the compound,-4.1612,ChEMBL,LPGAAUZJQIRAAG-CAYKKMKNSA-N,Thiazomycin A,C[C@H]1[C@@H]2[C@](C[C@@H](O1)O[C@H]3[C@@H]4[C@H]5C6=NC(=CS6)C(=O)N[C@@H](COC(=O)C7=C(CO4)C8=C(COC3=O)C=CC=C8N7O)C9=NC(=CS9)C1=NC(=C(C=C1C1=NC(=CS1)C(=O)N[C@H](C(=O)N/C(=C(\\C)/OC)/C1=NC(=CS1)C(=O)N5)[C@@H](C)O)O)C1=NC(=CS1)C(=O)NC(=C)C(=O)N)(OC(N2C)C)C,True
+LQGUBLBATBMXHT,doi:10.3390/molecules27041204,-3.326,literature_flav_quin,LQGUBLBATBMXHT-UHFFFAOYSA-N,chrysophanol,,False
+LTVDFSLWFKLJDQ,ChEMBL:Solubility of the compound,-5.0,ChEMBL,LTVDFSLWFKLJDQ-IHMCZWCLSA-N,"2-[(3R,7S,11S)-3-hydroxy-3,7,11,15-tetramethylhexadecyl]-3,5,6-trimethylcyclohexa-2,5-diene-1,4-dione",CC1=C(C(=O)C(=C(C1=O)C)CC[C@@](C)(CCC[C@@H](C)CCC[C@@H](C)CCCC(C)C)O)C,True
+LWHDQPLUIFIFFT,datasets_new:353,-3.8424,datasets_new,LWHDQPLUIFIFFT-UHFFFAOYSA-N,,,True
+MBNGWHIJMBWFHU,datasets_inS:710,-6.199,datasets_inS,MBNGWHIJMBWFHU-UHFFFAOYSA-N,,,True
+MBWXNTAXLNYFJB,datasets_new:355,-11.961,datasets_new,MBWXNTAXLNYFJB-NKFFZRIASA-N,,,True
+MFAGGRNFQCMCMB,ChEMBL:Aqueous solubility of compound after 24 hrs by HPLC analysis,-0.8225,ChEMBL,MFAGGRNFQCMCMB-XCUVFUBSSA-M,"sodium 3-[(2S,3R,4R,5S,6R)-3,4-dihydroxy-6-(hydroxymethyl)-5-[(2S,3R,4S,5R,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyoxan-2-yl]oxy-5-hydroxy-4-oxo-2-(3,4,5-trihydroxyphenyl)chromen-7-olate",C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)[O-])O)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O[C@H]5[C@@H]([C@H]([C@H]([C@H](O5)CO)O)O)O)O)O.[Na+],True
+MJVAVZPDRWSRRC,ChEMBL:Solubility in water was determined,-4.2107,ChEMBL,MJVAVZPDRWSRRC-UHFFFAOYSA-N,menadione,CC1=CC(=O)c2ccccc2C1=O,True
+MJVAVZPDRWSRRC,datasets_new:452,-3.032,datasets_new,MJVAVZPDRWSRRC-UHFFFAOYSA-N,,,True
+MQZIGYBFDRPAKN,doi:10.1002/jps.10359,-7.329,literature_lowdata,MQZIGYBFDRPAKN-UWFIBFSHSA-N,astaxanthin,,False
+MQZIGYBFDRPAKN,doi:10.2903/j.efsa.2026.10036,-6.857,literature_lowdata,MQZIGYBFDRPAKN-UWFIBFSHSA-N,astaxanthin,,True
+MQZIGYBFDRPAKN,doi:10.3390/molecules23112822,-5.614,literature_lowdata,MQZIGYBFDRPAKN-UWFIBFSHSA-N,astaxanthin,,True
+MRIAQLRQZPPODS,doi:10.1016/j.apsb.2019.07.007,-5.255,literature_flav_quin,MRIAQLRQZPPODS-UHFFFAOYSA-N,nobiletin,,False
+MRIAQLRQZPPODS,doi:10.1155/bmri/9477110,-4.395,literature_flav_quin,MRIAQLRQZPPODS-UHFFFAOYSA-N,nobiletin,,False
+MSFORAYTBARFHE,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.6839,ChEMBL,MSFORAYTBARFHE-UHFFFAOYSA-N,"5,6,7-trihydroxy-2-[4-(3-morpholin-4-ylpropoxy)phenyl]chromen-4-one",C1COCCN1CCCOC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O,True
+MXNZCIQNSJMZST,datasets_new:161,-2.19,datasets_new,MXNZCIQNSJMZST-UHFFFAOYSA-N,,,True
+MYKLQMNSFPAPLZ,datasets_new:362,-1.2883,datasets_new,MYKLQMNSFPAPLZ-UHFFFAOYSA-N,,,True
+NEZONWMXZKDMKF,doi:10.2147/ijn.s374895,-3.46,literature_lowdata,NEZONWMXZKDMKF-SNVBAGLBSA-N,shikonin,,False
+NFXTZLQCVNTSMH,ChEMBL:Aqueous solubility of the compound,-1.6518,ChEMBL,NFXTZLQCVNTSMH-FKRTTWPNSA-N,"19-[(1' S,4' R)-4'-hydroxy-1'-methoxy-2'-oxopentyl]geldanamycin",C[C@H]1C[C@@H]([C@@H]([C@H](/C=C(/[C@@H]([C@H](/C=C\\C=C(\\C(=O)NC2=C(C(=O)C(=C(C1)C2=O)OC)[C@@H](C(=O)C[C@@H](C)O)OC)/C)OC)OC(=O)N)\\C)C)O)OC,True
+NGMYNFJANBHLKA,doi:10.3390/cells15100935,-4.016,literature_flav_quin,NGMYNFJANBHLKA-LVKFHIPRSA-N,icariside II,,False
+NJWGQARXZDRHCD,AqSolDB,-6.1171462485,AqSolDB,NJWGQARXZDRHCD-UHFFFAOYSA-N,2-methylanthraquinone,Cc1ccc2c(c1)C(=O)c1ccccc1C2=O,True
+NQVBCGTZRWHVSY,datasets_inS:661,-7.986,datasets_inS,NQVBCGTZRWHVSY-UHFFFAOYSA-N,,,True
+NTWNXAMFMHTPEG,ChEMBL:Solubility of the compound in water by UV-visible spectrophotometry,-5.1129,ChEMBL,NTWNXAMFMHTPEG-UHFFFAOYSA-N,"8-(diethylaminomethyl)-5,6,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",CCN(CC)CC1=C(C(=C(C2=C1OC(=CC2=O)C3=CC=C(C=C3)O)O)O)O,True
+NWIBSHFKIJFRCO,doi:10.1016/j.tca.2012.07.014,-4.767311896693896,thermoml,NWIBSHFKIJFRCO-WUDYKRTCSA-N,ametycine,,True
+NWIBSHFKIJFRCO,structured:2160,-2.564,structured,NWIBSHFKIJFRCO-UHFFFAOYSA-N,Mitomycin C,,True
+NWIBSHFKIJFRCO,datasets_new:367,-1.5983,datasets_new,NWIBSHFKIJFRCO-WUDYKRTCSA-N,,,True
+NXBNYUSXDBHELA,AqSolDB,-5.7,AqSolDB,NXBNYUSXDBHELA-DHZHZOJOSA-N,,COC1=CC=C(/C=C/C(=O)C2=CC=CC=C2O)C=C1,True
+NZRRECYUCGBXMQ,ChEMBL:Solubility in Hanks balanced salt solution at 1 mg after 24 hrs,-6.0,ChEMBL,NZRRECYUCGBXMQ-UHFFFAOYSA-N,"[2-acetyloxy-5-(3,5,7-triacetyloxy-4-oxochromen-2-yl)phenyl] 4-aminobenzoate",CC(=O)OC1=C(C=C(C=C1)C2=C(C(=O)C3=C(O2)C=C(C=C3OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C4=CC=C(C=C4)N,True
+OARJIBGTOHFRLX,ChEMBL:Solubility in water,-3.4174,ChEMBL,OARJIBGTOHFRLX-HXUWFJFHSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] (2R)-4-methyl-2-[(3,5,6-trimethylpyrazin-2-yl)methoxycarbonylamino]pentanoate",CC1=C(N=C(C(=N1)C)COC(=O)N[C@H](CC(C)C)C(=O)OC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O)C,True
+OBGBGHKYJAOXRR,datasets_inS:713,-3.78,datasets_inS,OBGBGHKYJAOXRR-UHFFFAOYSA-N,,,True
+OBGBGHKYJAOXRR,datasets_inS:795,-1.727,datasets_inS,OBGBGHKYJAOXRR-UHFFFAOYSA-N,,,True
+OBLNWSCLAYSJJR,datasets_inS:714,-4.02,datasets_inS,OBLNWSCLAYSJJR-UHFFFAOYSA-N,,,True
+OBLNWSCLAYSJJR,ChEMBL:Solubility in water was determined,-3.7409,ChEMBL,OBLNWSCLAYSJJR-UHFFFAOYSA-N,Quinoclamin,NC1=C(Cl)C(=O)c2ccccc2C1=O,True
+OENHQHLEOONYIE,doi:10.3390/molecules24213947,-9.0,literature_lowdata,OENHQHLEOONYIE-JLTXGRSLSA-N,beta-carotene,,False
+OENHQHLEOONYIE,datasets_inS:662,-7.554,datasets_inS,OENHQHLEOONYIE-UHFFFAOYSA-N,,,True
+OENHQHLEOONYIE,doi:10.1016/j.cjche.2020.07.006,-6.222,literature_r1,OENHQHLEOONYIE-JLTXGRSLSA-N,beta-carotene,,True
+OENHQHLEOONYIE,datasets_inS:753,-5.952,datasets_inS,OENHQHLEOONYIE-JLTXGRSLSA-N,,,True
+OPJZLUXFQFQYAI,doi:10.3390/pharmaceutics18050603,-3.689,literature_flav_quin,OPJZLUXFQFQYAI-GNPVFZCLSA-N,isoquercitrin,,False
+ORXQGKIUCDPEAJ,doi:10.3390/gels9020143,-6.072,literature_flav_quin,ORXQGKIUCDPEAJ-YRNVUSSQSA-N,xanthohumol,,False
+ORXQGKIUCDPEAJ,doi:10.3390/polym18141724,-5.549,literature_flav_quin,ORXQGKIUCDPEAJ-YRNVUSSQSA-N,xanthohumol,,False
+ORXQGKIUCDPEAJ,doi:10.3390/molecules24234245,-5.436,literature_flav_quin,ORXQGKIUCDPEAJ-YRNVUSSQSA-N,xanthohumol,,False
+OVDHHBSXPFXYPD,ChEMBL:Solubility in water,-3.3479,ChEMBL,OVDHHBSXPFXYPD-HSZRJFAPSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] (2R)-3-methyl-2-[(3,5,6-trimethylpyrazine-2-carbonyl)amino]butanoate",CC1=C(N=C(C(=N1)C)C(=O)N[C@H](C(C)C)C(=O)OC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O)C,True
+OVSQVDMCBVZWGM,doi:10.3390/molecules27092761,-3.725,literature_r1,OVSQVDMCBVZWGM-DTGCRPNFSA-N,hyperoside,,True
+OXGUCUVFOIWWQJ,datasets_new:99,-3.845,datasets_new,OXGUCUVFOIWWQJ-UHFFFAOYSA-N,,,True
+PANBLRFOYVHJJW,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.6283,ChEMBL,PANBLRFOYVHJJW-UHFFFAOYSA-N,"5,6,7-trihydroxy-2-[4-(2-morpholin-4-ylethoxy)phenyl]chromen-4-one",C1COCCN1CCOC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O,True
+PANKHBYNKQNAHN,doi:10.5599/admet.2626,-7.04,literature_lowdata,PANKHBYNKQNAHN-MQQNZMFNSA-N,crocetin,,True
+PANKHBYNKQNAHN,doi:10.1021/acsomega.4c02116,-5.738,literature_lowdata,PANKHBYNKQNAHN-MQQNZMFNSA-N,crocetin,,True
+PANKHBYNKQNAHN,doi:10.3390/pharmaceutics15122790,-5.426,literature_r1,PANKHBYNKQNAHN-MQQNZMFNSA-N,crocetin (trans),,True
+PCASYCDAFSQVQH,ChEMBL:Solubility of the compound in aqueous sodium carbonate,-0.9013,ChEMBL,PCASYCDAFSQVQH-UHFFFAOYSA-N,"6-[2-(3,4-dihydroxyphenyl)-4-oxochromen-3-yl]oxy-6-oxohexanoic acid",C1=CC=C2C(=C1)C(=O)C(=C(O2)C3=CC(=C(C=C3)O)O)OC(=O)CCCCC(=O)O,True
+PDRMQYDKNKWWAD,ChEMBL:Solubility in water,-4.1941,ChEMBL,PDRMQYDKNKWWAD-UHFFFAOYSA-N,"(3,5,6-trimethylpyrazin-2-yl)methyl 2-[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenoxy]acetate",CC1=C(N=C(C(=N1)C)COC(=O)COC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O)C,True
+PEFNSGRTCBGNAN,doi:10.1111/1751-7915.14095,-5.572,literature_flav_quin,PEFNSGRTCBGNAN-QNDFHXLGSA-N,cynaroside,,True
+PEFNSGRTCBGNAN,doi:10.3390/antiox13121530,-3.919,literature_flav_quin,PEFNSGRTCBGNAN-QNDFHXLGSA-N,cynaroside,,True
+PIBAGQOTQRQCHO,ChEMBL:Aqueous solubility of compound after 24 hrs by HPLC analysis,-7.113,ChEMBL,PIBAGQOTQRQCHO-XZWHJWJRSA-N,"[(2R,3R,4S,5R,6S)-4,5-diacetyloxy-6-[5-hydroxy-4-oxo-7-phenylmethoxy-2-[3,4,5-tris(phenylmethoxy)phenyl]chromen-3-yl]oxy-3-[(2S,3R,4S,5S,6R)-3,4,5-triacetyloxy-6-(acetyloxymethyl)oxan-2-yl]oxyoxan-2-yl]methyl acetate",CC(=O)OC[C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)OC2=C(OC3=CC(=CC(=C3C2=O)O)OCC4=CC=CC=C4)C5=CC(=C(C(=C5)OCC6=CC=CC=C6)OCC7=CC=CC=C7)OCC8=CC=CC=C8)OC(=O)C)OC(=O)C)O[C@H]9[C@@H]([C@H]([C@H]([C@H](O9)COC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C,True
+PKRBGTILDXYFLP,ChEMBL:Solubility in water,-3.1528,ChEMBL,PKRBGTILDXYFLP-UHFFFAOYSA-N,"(3,5,6-trimethylpyrazin-2-yl)methyl 4-[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenoxy]butanoate",CC1=C(N=C(C(=N1)C)COC(=O)CCCOC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O)C,True
+PLTGBUPHJAKFMA,ChEMBL:Solubility at room temperature after 6 hrs by HPLC,-4.0915,ChEMBL,PLTGBUPHJAKFMA-RCZMPJGQSA-N,CID 70824163,C[C@H]1C[C@@H]([C@@H]([C@H](/C=C(/[C@@H]([C@@H](/C=C\\C=C(\\C(=O)NC2=CC(=O)C=C([C@@H]1OC)C2=O)/C)C)OC(=O)N)\\C)C)OC)OC,True
+PWIGYBONXWGOQE,datasets_inS:663,-1.808,datasets_inS,PWIGYBONXWGOQE-UHFFFAOYSA-N,,,True
+PXSOHRWMIRDKMP,datasets_new:378,-0.3347,datasets_new,PXSOHRWMIRDKMP-UHFFFAOYSA-N,,,True
+PZEAOQXWJLQEHR,ChEMBL:Solubility in water,-3.3918,ChEMBL,PZEAOQXWJLQEHR-RMKBEBRYSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] (2R,3S)-3-methyl-2-[(3,5,6-trimethylpyrazin-2-yl)methoxycarbonylamino]pentanoate",CC[C@H](C)[C@H](C(=O)OC1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O)NC(=O)OCC4=NC(=C(N=C4C)C)C,True
+QBPFLULOKWLNNW,AqSolDB,-5.19,AqSolDB,QBPFLULOKWLNNW-UHFFFAOYSA-N,chrysazin,O=C1c2cccc(O)c2C(=O)c2c(O)cccc21,True
+QDRXWCAVUNHOGA,datasets_new:174,-7.76,datasets_new,QDRXWCAVUNHOGA-UHFFFAOYSA-N,,,True
+QDRXWCAVUNHOGA,datasets_new:260,-7.7398,datasets_new,QDRXWCAVUNHOGA-UHFFFAOYSA-N,,,True
+QGTBKSTUWGAYSX,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.6207,ChEMBL,QGTBKSTUWGAYSX-UHFFFAOYSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] N,N-diethylcarbamate",CCN(CC)C(=O)OC1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O,True
+QGVSWKWCURACSC,ChEMBL:Solubility of the compound in water by UV-visible spectrophotometry,-5.1506,ChEMBL,QGVSWKWCURACSC-UHFFFAOYSA-N,"8-[(4-ethylpiperazin-1-yl)methyl]-5,6,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",CCN1CCN(CC1)CC2=C(C(=C(C3=C2OC(=CC3=O)C4=CC=C(C=C4)O)O)O)O,True
+QRRPMGJBUSEVGH,ChEMBL:Thermodynamic aqueous solubility of the compound,-0.8372,ChEMBL,QRRPMGJBUSEVGH-QQVLDWDYSA-N,"3-bromo-5-hydroxy-2-(3-hydroxy-4-methoxyphenyl)-7-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-[[(2R,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxymethyl]oxan-2-yl]oxychromen-4-one",C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=CC(=C4C(=C3)OC(=C(C4=O)Br)C5=CC(=C(C=C5)OC)O)O)O)O)O)O)O)O,True
+QRRPMGJBUSEVGH,ChEMBL:Aqueous solubility of the compound in water after 2 days by HPLC analysis,-0.5068,ChEMBL,QRRPMGJBUSEVGH-QQVLDWDYSA-N,"3-bromo-5-hydroxy-2-(3-hydroxy-4-methoxyphenyl)-7-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-[[(2R,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxymethyl]oxan-2-yl]oxychromen-4-one",C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=CC(=C4C(=C3)OC(=C(C4=O)Br)C5=CC(=C(C=C5)OC)O)O)O)O)O)O)O)O,True
+QTQAWLPCGQOSGP,ChEMBL:Aqueous solubility of the compound,-5.4477,ChEMBL,QTQAWLPCGQOSGP-UPLAMSTMSA-N,geldanamycin,COC1=C2C[C@@H](C)C[C@H](OC)[C@H](O)[C@@H](C)/C=C(C)[C@H](OC(N)=O)[C@@H](OC)/C=CC=C(/C)C(=O)NC(=CC1=O)C2=O,True
+QZPQTZZNNJUOLS,ChEMBL:Aqueous solubility of the compound,-3.8045,ChEMBL,QZPQTZZNNJUOLS-UHFFFAOYSA-N,beta-lapachone,CC1(C)CCC2=C(O1)c1ccccc1C(=O)C2=O,True
+QZPQTZZNNJUOLS,ChEMBL:Intrinsic aqueous solubility of compound by Avdeef-Bucher potentiometric titrati,-3.7508,ChEMBL,QZPQTZZNNJUOLS-UHFFFAOYSA-N,beta-lapachone,CC1(C)CCC2=C(O1)c1ccccc1C(=O)C2=O,True
+QZPQTZZNNJUOLS,ChEMBL:Thermodynamic aqueous solubility of the compound,-3.3843,ChEMBL,QZPQTZZNNJUOLS-UHFFFAOYSA-N,beta-lapachone,CC1(C)CCC2=C(O1)c1ccccc1C(=O)C2=O,True
+QZZSAWGVHXXMID,datasets_new:385,-1.3055,datasets_new,QZZSAWGVHXXMID-UHFFFAOYSA-N,,,True
+REFJWTPEDVJJIY,doi:10.1155/2014/180845,-6.003,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,doi:10.3390/ijms241411857,-5.771,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,ChEMBL:Solubility in Hanks balanced salt solution at 1 mg after 24 hrs,-5.6383,ChEMBL,REFJWTPEDVJJIY-UHFFFAOYSA-N,"2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxychromen-4-one",C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O,True
+REFJWTPEDVJJIY,doi:10.1016/j.jsps.2021.08.005,-5.6,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,True
+REFJWTPEDVJJIY,doi:10.3390/ph14090837,-5.529,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,doi:10.5114/bta.2024.145258,-5.48,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,doi:10.1016/j.crfs.2026.101319,-5.443,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,doi:10.55730/1300-0527.3411,-5.296,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,True
+REFJWTPEDVJJIY,doi:10.1007/s13659-024-00470-y,-5.179,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,doi:10.1016/j.jfoodeng.2010.04.001,-5.148,literature_r1,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,True
+REFJWTPEDVJJIY,datasets_new:213,-5.0994,datasets_new,REFJWTPEDVJJIY-UHFFFAOYSA-N,,,True
+REFJWTPEDVJJIY,doi:10.3390/pharmaceutics16101276,-5.064,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,True
+REFJWTPEDVJJIY,doi:10.1039/d4ra08796h,-4.936,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,True
+REFJWTPEDVJJIY,doi:10.3390/pharmaceutics13122160,-4.635,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,doi:10.1016/j.molliq.2014.05.006,-4.59,literature_r1,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,True
+REFJWTPEDVJJIY,doi:10.1080/13880209.2024.2421759,-4.48,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,doi:10.3390/pharmaceutics15122675,-4.314,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,True
+REFJWTPEDVJJIY,doi:10.1021/acs.cgd.3c00590,-4.179,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,datasets_new:106,-3.702,datasets_new,REFJWTPEDVJJIY-UHFFFAOYSA-N,,,True
+REFJWTPEDVJJIY,doi:10.1186/s13065-026-01883-1,-3.63,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,True
+REFJWTPEDVJJIY,doi:10.3390/ijms252212091,-3.091,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,doi:10.1021/je9010757,-2.517328656923839,literature_r1,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,True
+REFJWTPEDVJJIY,doi:10.1186/s12970-017-0190-y,-2.48,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,doi:10.1021/acsomega.5c10953,-2.458,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,True
+REFJWTPEDVJJIY,doi:10.1186/s40643-022-00538-y,-2.242,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,doi:10.2147/ijn.s451206,-2.027,literature_flav_quin,REFJWTPEDVJJIY-UHFFFAOYSA-N,quercetin,,False
+REFJWTPEDVJJIY,AqSolDB,-1.99,AqSolDB,REFJWTPEDVJJIY-UHFFFAOYSA-N,"2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxychromen-4-one",C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O,True
+RGCKGOZRHPZPFP,datasets_inS:687,-2.78,datasets_inS,RGCKGOZRHPZPFP-UHFFFAOYSA-N,,,True
+RHMXXJGYXNZAPX,doi:10.1186/s13020-023-00801-0,-6.034,literature_flav_quin,RHMXXJGYXNZAPX-UHFFFAOYSA-N,emodin,,False
+RHMXXJGYXNZAPX,datasets_new:214,-5.3596,datasets_new,RHMXXJGYXNZAPX-UHFFFAOYSA-N,,,True
+RHMXXJGYXNZAPX,datasets_new:388,-3.95,datasets_new,RHMXXJGYXNZAPX-UHFFFAOYSA-N,,,True
+RHMXXJGYXNZAPX,doi:10.1186/s12951-023-02165-x,-3.587,literature_flav_quin,RHMXXJGYXNZAPX-UHFFFAOYSA-N,emodin,,False
+RHMXXJGYXNZAPX,doi:10.3390/ijms21062217,-3.085,literature_flav_quin,RHMXXJGYXNZAPX-UHFFFAOYSA-N,emodin,,False
+RIRRKCNYYGLJIE,ChEMBL:Solubility in water,-3.06,ChEMBL,RIRRKCNYYGLJIE-UHFFFAOYSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] 2-[(3,5,6-trimethylpyrazin-2-yl)methoxycarbonylamino]acetate",CC1=C(N=C(C(=N1)C)COC(=O)NCC(=O)OC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O)C,True
+RPMNUQRUHXIGHK,ChEMBL:Aqueous solubility of the compound in water after 2 days by HPLC analysis,-3.7054,ChEMBL,RPMNUQRUHXIGHK-PYXJVEIZSA-N,"7-[(2S,3R,4S,5S,6R)-4,5-dihydroxy-6-(hydroxymethyl)-3-[(2S,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxyoxan-2-yl]oxy-5-hydroxy-2-(4-hydroxyphenyl)chromen-4-one",C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@@H]2[C@H]([C@@H]([C@H](O[C@H]2OC3=CC(=C4C(=C3)OC(=CC4=O)C5=CC=C(C=C5)O)O)CO)O)O)O)O)O,True
+RSIPYHXYXORKLW,ChEMBL:Solubility of the compound in aqueous sodium carbonate,-0.8835,ChEMBL,RSIPYHXYXORKLW-UHFFFAOYSA-N,6-[2-(4-hydroxyphenyl)-4-oxochromen-3-yl]oxy-6-oxohexanoic acid,C1=CC=C2C(=C1)C(=O)C(=C(O2)C3=CC=C(C=C3)O)OC(=O)CCCCC(=O)O,True
+RTIXKCRFFJGDFG,doi:10.1016/j.heliyon.2025.e41718,-6.15,literature_flav_quin,RTIXKCRFFJGDFG-UHFFFAOYSA-N,chrysin,,True
+RTIXKCRFFJGDFG,doi:10.3390/ma13163618,-5.401,literature_r1,RTIXKCRFFJGDFG-UHFFFAOYSA-N,chrysin,,True
+RTIXKCRFFJGDFG,datasets_new:215,-5.2265,datasets_new,RTIXKCRFFJGDFG-UHFFFAOYSA-N,,,True
+RTIXKCRFFJGDFG,doi:10.1021/acsomega.2c01041,-4.928,literature_flav_quin,RTIXKCRFFJGDFG-UHFFFAOYSA-N,chrysin,,False
+RTIXKCRFFJGDFG,doi:10.3390/pharmaceutics17020261,-4.706,literature_flav_quin,RTIXKCRFFJGDFG-UHFFFAOYSA-N,chrysin,,False
+RTIXKCRFFJGDFG,doi:10.4162/nrp.2023.17.3.421,-4.523,literature_flav_quin,RTIXKCRFFJGDFG-UHFFFAOYSA-N,chrysin,,False
+RTIXKCRFFJGDFG,doi:10.3390/foods10081912,-4.104,literature_flav_quin,RTIXKCRFFJGDFG-UHFFFAOYSA-N,chrysin,,False
+RTIXKCRFFJGDFG,doi:10.3389/fphar.2024.1336232,-3.511,literature_flav_quin,RTIXKCRFFJGDFG-UHFFFAOYSA-N,chrysin,,True
+RTIXKCRFFJGDFG,datasets_new:265,-3.433,datasets_new,RTIXKCRFFJGDFG-UHFFFAOYSA-N,,,True
+RTIXKCRFFJGDFG,doi:10.1021/je5001654,-2.987680676307426,literature_r1,RTIXKCRFFJGDFG-UHFFFAOYSA-N,chrysin,,True
+RTIXKCRFFJGDFG,doi:10.3390/molecules30071423,-1.82,literature_flav_quin,RTIXKCRFFJGDFG-UHFFFAOYSA-N,chrysin,,False
+RTZKJDOHYVQXGI,ChEMBL:Aqueous solubility of the compound,-4.301,ChEMBL,RTZKJDOHYVQXGI-BUULAXQMSA-N,Pradimicin S,CN[C@@H]1[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](OS(=O)(=O)O)[C@@H]2O)[C@@H](O)[C@H](O[C@@H]2c3cc(C)c(C(=O)N[C@@H](C)C(=O)O)c(O)c3-c3c(cc4c(c3O)C(=O)c3cc(OC)cc(O)c3C4=O)[C@@H]2O)O[C@H]1C,True
+RXWRBTXXJHQWMX,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.6004,ChEMBL,RXWRBTXXJHQWMX-UHFFFAOYSA-N,"N,N-dimethyl-2-[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenoxy]acetamide",CN(C)C(=O)COC1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O,True
+RZVHIXYEVGDQDX,structured:2910,-6.39,structured,RZVHIXYEVGDQDX-UHFFFAOYSA-N,Anthraquinone,,True
+RZVHIXYEVGDQDX,datasets_inS:665,-6.04,datasets_inS,RZVHIXYEVGDQDX-UHFFFAOYSA-N,,,True
+RZVHIXYEVGDQDX,datasets_inS:801,-5.615,datasets_inS,RZVHIXYEVGDQDX-UHFFFAOYSA-N,,,True
+RZVHIXYEVGDQDX,doi:10.3390/ijms27208960,-5.54,literature_flav_quin,RZVHIXYEVGDQDX-UHFFFAOYSA-N,anthraquinone,,False
+RZVHIXYEVGDQDX,structured:1301,-5.49,structured,RZVHIXYEVGDQDX-UHFFFAOYSA-N,Anthraquinone,,True
+RZVHIXYEVGDQDX,datasets_inS:688,-5.19,datasets_inS,RZVHIXYEVGDQDX-UHFFFAOYSA-N,,,True
+SEBIKDIMAPSUBY,doi:10.3390/md22010022,-1.877,literature_lowdata,SEBIKDIMAPSUBY-RTJKDTQDSA-N,crocin,,False
+SEBIKDIMAPSUBY,doi:10.5812/ijpr-144041,-1.78,literature_lowdata,SEBIKDIMAPSUBY-RTJKDTQDSA-N,crocin,,True
+SGEWCQFRYRRZDC,doi:10.21315/mjms2023.30.2.2,-4.754,literature_flav_quin,SGEWCQFRYRRZDC-VPRICQMDSA-N,vitexin,,False
+SGEWCQFRYRRZDC,doi:10.1039/d2ra04408k,-4.186,literature_flav_quin,SGEWCQFRYRRZDC-VPRICQMDSA-N,vitexin,,True
+SGEWCQFRYRRZDC,doi:10.3390/ph14090837,-3.754,literature_flav_quin,SGEWCQFRYRRZDC-VPRICQMDSA-N,vitexin,,False
+SJEBAWHUJDUKQK,AqSolDB,-5.9842424969,AqSolDB,SJEBAWHUJDUKQK-UHFFFAOYSA-N,2-Ethylanthraquinone,CCC1=CC=C2C(=O)C3=CC=CC=C3C(=O)C2=C1,True
+SJWWTRQNNRNTPU,doi:10.1016/j.ultsonch.2022.106215,-7.12,literature_lowdata,SJWWTRQNNRNTPU-ABBNZJFMSA-N,fucoxanthin,,True
+SQFSKOYWJBQGKQ,doi:10.1016/j.crfs.2025.101117,-3.602,literature_flav_quin,SQFSKOYWJBQGKQ-UHFFFAOYSA-N,kaempferide,,False
+SQVXWIUVAILQRH,datasets_new:399,-3.2327,datasets_new,SQVXWIUVAILQRH-UHFFFAOYSA-N,,,True
+SSBIZBFYZMBUHB,ChEMBL:Aqueous solubility of the compound by HPLC analysis,-0.7528,ChEMBL,SSBIZBFYZMBUHB-UHFFFAOYSA-N,"2-[4-(2-hydroxy-3-piperidin-1-ylpropoxy)phenyl]-5,7-dimethoxychromen-4-one;hydrochloride",COC1=CC2=C(C(=C1)OC)C(=O)C=C(O2)C3=CC=C(C=C3)OCC(CN4CCCCC4)O.Cl,True
+SSMAFYAMAYEXLB,ChEMBL:Solubility of the compound in water by UV-visible spectrophotometry,-5.0405,ChEMBL,SSMAFYAMAYEXLB-UHFFFAOYSA-N,"8-[(4-butylpiperazin-1-yl)methyl]-5,6,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",CCCCN1CCN(CC1)CC2=C(C(=C(C3=C2OC(=CC3=O)C4=CC=C(C=C4)O)O)O)O,True
+STQGQHZAVUOBTE,datasets_new:400,-4.1293,datasets_new,STQGQHZAVUOBTE-VGBVRHCVSA-N,,,True
+STQGQHZAVUOBTE,doi:10.2147/ijn.s359666,-1.245,literature_flav_quin,STQGQHZAVUOBTE-VGBVRHCVSA-N,daunorubicin,,False
+TUUXBSASAQJECY,doi:10.3390/molecules26113450,-5.566,literature_flav_quin,TUUXBSASAQJECY-UHFFFAOYSA-N,icaritin,,False
+TUUXBSASAQJECY,doi:10.3390/ma15041494,-4.652,literature_flav_quin,TUUXBSASAQJECY-UHFFFAOYSA-N,icaritin,,False
+TUUXBSASAQJECY,ChEMBL:Solubility of the compound in water incubated for 24 hrs under stirring conditio,-4.5663,ChEMBL,TUUXBSASAQJECY-UHFFFAOYSA-N,"3,5,7-trihydroxy-2-(4-methoxyphenyl)-8-(3-methylbut-2-enyl)chromen-4-one",CC(=CCC1=C2C(=C(C=C1O)O)C(=O)C(=C(O2)C3=CC=C(C=C3)OC)O)C,True
+TUVJEEHEJSLCQE,ChEMBL:Solubility of the compound in water by UV-visible spectrophotometry,-4.9348,ChEMBL,TUVJEEHEJSLCQE-UHFFFAOYSA-N,"5,6,7-trihydroxy-2-(4-hydroxyphenyl)-8-(morpholin-4-ylmethyl)chromen-4-one",C1COCCN1CC2=C(C(=C(C3=C2OC(=CC3=O)C4=CC=C(C=C4)O)O)O)O,True
+TYNLGDBUJLVSMA,doi:10.2147/ijn.s63395,-5.061,literature_flav_quin,TYNLGDBUJLVSMA-UHFFFAOYSA-N,diacerein,,False
+TYNLGDBUJLVSMA,doi:10.1080/10717544.2022.2032877,-4.648,literature_flav_quin,TYNLGDBUJLVSMA-UHFFFAOYSA-N,diacerein,,True
+TYNLGDBUJLVSMA,datasets_new:217,-4.3541,datasets_new,TYNLGDBUJLVSMA-UHFFFAOYSA-N,,,True
+TYNLGDBUJLVSMA,datasets_new:407,-3.6591,datasets_new,TYNLGDBUJLVSMA-UHFFFAOYSA-N,,,True
+TYUMAYSMJLPFAN,datasets_new:408,-7.7881,datasets_new,TYUMAYSMJLPFAN-UHFFFAOYSA-N,,,True
+TZBVLHJNNKGEDS,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.5726,ChEMBL,TZBVLHJNNKGEDS-UHFFFAOYSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] N,N-dimethylcarbamate",CN(C)C(=O)OC1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O,True
+TZJALUIVHRYQQB,doi:10.2147/ijn.s33014,-4.996,literature_flav_quin,TZJALUIVHRYQQB-XLRXWWTNSA-N,icariin,,True
+TZJALUIVHRYQQB,doi:10.3389/fphar.2023.1138686,-4.529,literature_r1,TZJALUIVHRYQQB-XLRXWWTNSA-N,icariin,,True
+TZJALUIVHRYQQB,doi:10.4103/0973-1296.117851,-4.365,literature_r1,TZJALUIVHRYQQB-XLRXWWTNSA-N,icariin,,True
+TZJALUIVHRYQQB,doi:10.1016/j.ultsonch.2022.106230,-4.239,literature_flav_quin,TZJALUIVHRYQQB-XLRXWWTNSA-N,icariin,,True
+TZJALUIVHRYQQB,doi:10.1016/j.fluid.2012.03.022,-3.989262621160361,thermoml,TZJALUIVHRYQQB-XLRXWWTNSA-N,icariin,,True
+UDPXIEUTIPNLKC,ChEMBL:Aqueous solubility in water incubated at 25 degC for 24 hrs by HPLC analysis,-0.9846,ChEMBL,UDPXIEUTIPNLKC-HXUWFJFHSA-N,"2-[4-[(2R)-2-hydroxy-3-(4-methylpiperazin-1-yl)propoxy]-3,5-dimethylphenyl]-5,7-dimethoxychromen-4-one",CC1=CC(=CC(=C1OC[C@@H](CN2CCN(CC2)C)O)C)C3=CC(=O)C4=C(O3)C=C(C=C4OC)OC,True
+UEVKKTHMHKFQRT,ChEMBL:Aqueous solubility of compound after 24 hrs by HPLC analysis,-7.7155,ChEMBL,UEVKKTHMHKFQRT-UHFFFAOYSA-N,"[3,5-bis[(2-hydroxybenzoyl)oxy]-4-oxo-2-[3,4,5-tris[(2-hydroxybenzoyl)oxy]phenyl]chromen-7-yl] 2-hydroxybenzoate",C1=CC=C(C(=C1)C(=O)OC2=CC3=C(C(=C2)OC(=O)C4=CC=CC=C4O)C(=O)C(=C(O3)C5=CC(=C(C(=C5)OC(=O)C6=CC=CC=C6O)OC(=O)C7=CC=CC=C7O)OC(=O)C8=CC=CC=C8O)OC(=O)C9=CC=CC=C9O)O,True
+UGNWTBMOAKPKBL,AqSolDB,-5.0896861436,AqSolDB,UGNWTBMOAKPKBL-UHFFFAOYSA-N,"tetrachloro-1,4-benzoquinone",O=C1C(Cl)=C(Cl)C(=O)C(Cl)=C1Cl,True
+UGNWTBMOAKPKBL,datasets_inS:803,-4.041,datasets_inS,UGNWTBMOAKPKBL-UHFFFAOYSA-N,,,True
+UGNWTBMOAKPKBL,datasets_inS:689,-2.993,datasets_inS,UGNWTBMOAKPKBL-UHFFFAOYSA-N,,,True
+ULAWEOWOXLQMRH,ChEMBL:Intrinsic solubility of compound by potentiometric titration assay,-5.6517,ChEMBL,ULAWEOWOXLQMRH-UHFFFAOYSA-N,"8-[(3,5-dimethyl-1H-pyrazol-4-yl)oxy]-5,7-dihydroxy-2-(4-piperazin-1-ylphenyl)chromen-4-one",CC1=C(C(=NN1)C)OC2=C(C=C(C3=C2OC(=CC3=O)C4=CC=C(C=C4)N5CCNCC5)O)O,True
+UOFUGLTYJUVSGL,ChEMBL:Solubility of the compound in water by UV-visible spectrophotometry,-5.1379,ChEMBL,UOFUGLTYJUVSGL-UHFFFAOYSA-N,"5,6,7-trihydroxy-2-(4-hydroxyphenyl)-8-[(4-methylpiperazin-1-yl)methyl]chromen-4-one",CN1CCN(CC1)CC2=C(C(=C(C3=C2OC(=CC3=O)C4=CC=C(C=C4)O)O)O)O,True
+UYDYTUHDRBBLFB,datasets_new:412,-7.9586,datasets_new,UYDYTUHDRBBLFB-UHFFFAOYSA-N,,,True
+VBHKTXLEJZIDJF,datasets_new:413,-5.0517,datasets_new,VBHKTXLEJZIDJF-UHFFFAOYSA-N,,,True
+VBHKTXLEJZIDJF,datasets_new:272,-5.0233,datasets_new,VBHKTXLEJZIDJF-UHFFFAOYSA-N,,,True
+VCCRNZQBSJXYJD,doi:10.3390/molecules22081311,-4.276,literature_flav_quin,VCCRNZQBSJXYJD-UHFFFAOYSA-N,galangin,,False
+VCMMXZQDRFWYSE,doi:10.2147/ijn.s293480,-3.377,literature_flav_quin,VCMMXZQDRFWYSE-UHFFFAOYSA-N,plumbagin,,False
+VCMMXZQDRFWYSE,datasets_new:117,-2.797,datasets_new,VCMMXZQDRFWYSE-UHFFFAOYSA-N,,,True
+VEVZSMAEJFVWIL,datasets_new:414,-4.0016,datasets_new,VEVZSMAEJFVWIL-UHFFFAOYSA-O,,,True
+VJVOAGLABGZRSL,datasets_new:273,-0.8112,datasets_new,VJVOAGLABGZRSL-UHFFFAOYSA-N,,,True
+VMKJUNSTRDDBDB,ChEMBL:Solubility in Hanks balanced salt solution at 1 mg after 24 hrs,-5.8239,ChEMBL,VMKJUNSTRDDBDB-UHFFFAOYSA-N,"[2-hydroxy-5-(3,5,7-trihydroxy-4-oxochromen-2-yl)phenyl] 4-aminobenzoate",C1=CC(=CC=C1C(=O)OC2=C(C=CC(=C2)C3=C(C(=O)C4=C(C=C(C=C4O3)O)O)O)O)N,True
+VUGRLRAUZWGZJP,ChEMBL:Aqueous solubility of the compound by UV-Vis spectrophotometric analysis,-5.0867,ChEMBL,VUGRLRAUZWGZJP-IAAKTDFRSA-N,"5,6-dihydroxy-2-(4-hydroxyphenyl)-7-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxychromen-4-one",C1=CC(=CC=C1C2=CC(=O)C3=C(C(=C(C=C3O2)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O)O)O,True
+VWZBHIUJSIXBNL,ChEMBL:Solubility in water,-3.5982,ChEMBL,VWZBHIUJSIXBNL-UHFFFAOYSA-N,"2-(2,6-dioxopiperidin-3-yl)-4-[2-[2-[2-[4-[3-(6,7,10-trimethoxy-4-oxobenzo[h]chromen-2-yl)phenyl]triazol-1-yl]ethoxy]ethoxy]ethoxy]isoindole-1,3-dione",COC1=C2C(=CC3=C(C2=C(C=C1)OC)OC(=CC3=O)C4=CC(=CC=C4)C5=CN(N=N5)CCOCCOCCOC6=CC=CC7=C6C(=O)N(C7=O)C8CCC(=O)NC8=O)OC,True
+WATBTMOLFBEXOZ,ChEMBL:Solubility in water,-2.8933,ChEMBL,WATBTMOLFBEXOZ-UHFFFAOYSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] 2-[(3,5,6-trimethylpyrazine-2-carbonyl)amino]acetate",CC1=C(N=C(C(=N1)C)C(=O)NCC(=O)OC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O)C,True
+WBZGJDJREGTHSK,ChEMBL:Aqueous solubility of the compound in water after 2 days by HPLC analysis,-0.4446,ChEMBL,WBZGJDJREGTHSK-QQVLDWDYSA-N,"3-chloro-5-hydroxy-2-(3-hydroxy-4-methoxyphenyl)-7-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-[[(2R,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxymethyl]oxan-2-yl]oxychromen-4-one",C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=CC(=C4C(=C3)OC(=C(C4=O)Cl)C5=CC(=C(C=C5)OC)O)O)O)O)O)O)O)O,True
+WCLWQRRWNLIMTE,ChEMBL:Solubility of the compound in water incubated for 24 hrs under stirring conditio,-1.7146,ChEMBL,WCLWQRRWNLIMTE-UWLFHCHHSA-N,"5-hydroxy-2-(4-methoxyphenyl)-8-(3-methylbut-2-enyl)-7-(2-pyrrolidin-1-ylethoxy)-3-[(2R,3S,4S,5S,6R)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxychromen-4-one",C[C@@H]1[C@H]([C@@H]([C@@H]([C@H](O1)OC2=C(OC3=C(C2=O)C(=CC(=C3CC=C(C)C)OCCN4CCCC4)O)C5=CC=C(C=C5)OC)O)O)O,True
+WEPBGSIAWZTEJR,ChEMBL:Aqueous solubility of the compound at room temperature by HPLC,-1.301,ChEMBL,WEPBGSIAWZTEJR-UHFFFAOYSA-N,"2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-3-methoxychromen-4-one",COC1=C(OC2=CC(=CC(=C2C1=O)O)O)C3=CC(=C(C=C3)O)O,True
+WPICPWIIIBCXCV,ChEMBL:Aqueous solubility of the compound at physiological pH,-4.699,ChEMBL,WPICPWIIIBCXCV-NJGWPHBESA-N,pradimicin A,CN[C@@H]1[C@H](O[C@@H]2OC[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@H](O[C@H]2c3cc(C)c(C(=O)N[C@H](C)C(=O)O)c(O)c3-c3c(cc4c(c3O)C(=O)c3cc(OC)cc(O)c3C4=O)[C@@H]2O)O[C@@H]1C,True
+WVCHIGAIXREVNS,datasets_new:276,-2.8344,datasets_new,WVCHIGAIXREVNS-UHFFFAOYSA-N,,,True
+WVCHIGAIXREVNS,datasets_new:420,-2.2424,datasets_new,WVCHIGAIXREVNS-UHFFFAOYSA-N,,,True
+WVYXNIXAMZOZFK,ChEMBL:Aqueous solubility of the compound,-2.8626,ChEMBL,WVYXNIXAMZOZFK-UHFFFAOYSA-N,diaziquone,CCOC(=O)NC1=C(N2CC2)C(=O)C(NC(=O)OCC)=C(N2CC2)C1=O,True
+WVYXNIXAMZOZFK,structured:7336,-2.704,structured,WVYXNIXAMZOZFK-UHFFFAOYSA-N,DIAZIQUONE,,True
+WVYXNIXAMZOZFK,datasets_inS:804,-2.141,datasets_inS,WVYXNIXAMZOZFK-UHFFFAOYSA-N,,,True
+XAYJJRYBLNWGML,ChEMBL:Aqueous solubility of the compound in water after 2 days by HPLC analysis,-1.6871,ChEMBL,XAYJJRYBLNWGML-CKUYJMSWSA-N,"3-bromo-5-hydroxy-2-(4-methoxyphenyl)-7-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-[[(2R,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxymethyl]oxan-2-yl]oxychromen-4-one",C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=CC(=C4C(=C3)OC(=C(C4=O)Br)C5=CC=C(C=C5)OC)O)O)O)O)O)O)O,True
+XCGSFFUVFURLIX,structured:2883,-3.118,structured,XCGSFFUVFURLIX-UHFFFAOYSA-N,Ergotamine D-tartrate,,True
+XHEFDIBZLJXQHF,doi:10.3390/pharmaceutics13070970,-4.758,literature_flav_quin,XHEFDIBZLJXQHF-UHFFFAOYSA-N,fisetin,,False
+XHEFDIBZLJXQHF,doi:10.3390/cells12242821,-4.457,literature_flav_quin,XHEFDIBZLJXQHF-UHFFFAOYSA-N,fisetin,,False
+XHEFDIBZLJXQHF,doi:10.1016/j.enzmictec.2022.110111,-4.323,literature_r1,XHEFDIBZLJXQHF-UHFFFAOYSA-N,fisetin,,True
+XHEFDIBZLJXQHF,doi:10.1007/s13346-023-01409-5,-3.256,literature_flav_quin,XHEFDIBZLJXQHF-UHFFFAOYSA-N,fisetin,,True
+XHEFDIBZLJXQHF,doi:10.3389/fimmu.2024.1427573,-2.457,literature_flav_quin,XHEFDIBZLJXQHF-UHFFFAOYSA-N,fisetin,,False
+XLTFNNCXVBYBSX,doi:10.1371/journal.pone.0127282,-5.631,literature_flav_quin,XLTFNNCXVBYBSX-UHFFFAOYSA-N,wogonin,,True
+XLTFNNCXVBYBSX,datasets_inS:805,-4.94,datasets_inS,XLTFNNCXVBYBSX-UHFFFAOYSA-N,,,True
+XLTFNNCXVBYBSX,ChEMBL:Intrinsic solubility of compound by potentiometric titration assay,-4.3398,ChEMBL,XLTFNNCXVBYBSX-UHFFFAOYSA-N,"5,7-dihydroxy-8-methoxy-2-phenylchromen-4-one",COC1=C(C=C(C2=C1OC(=CC2=O)C3=CC=CC=C3)O)O,True
+XLTFNNCXVBYBSX,doi:10.2147/ijn.s28089,-4.0,literature_flav_quin,XLTFNNCXVBYBSX-UHFFFAOYSA-N,wogonin,,True
+XMXQLBVVSBLNQO,ChEMBL:Aqueous solubility of the compound by HPLC analysis,-1.4087,ChEMBL,XMXQLBVVSBLNQO-UHFFFAOYSA-N,"5,7-dimethoxy-2-[4-(2-piperidin-1-ylethoxy)phenyl]chromen-4-one;hydrochloride",COC1=CC2=C(C(=C1)OC)C(=O)C=C(O2)C3=CC=C(C=C3)OCCN4CCCCC4.Cl,True
+XOGPDSATLSAZEK,structured:4260,-6.145,structured,XOGPDSATLSAZEK-UHFFFAOYSA-N,2-Aminoanthraquinone,,True
+XREUEWVEMYWFFA,datasets_new:423,-4.5149,datasets_new,XREUEWVEMYWFFA-CSKJXFQVSA-N,,,True
+XUCLCXLEARIZOI,ChEMBL:Solubility of compound in water at 0.1 to 10 ug/ml by UV spectrophotometry,-4.4155,ChEMBL,XUCLCXLEARIZOI-UHFFFAOYSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] morpholine-4-carboxylate",C1COCCN1C(=O)OC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O,True
+XXQVCGHGQCAKKA,datasets_new:425,-2.4024,datasets_new,XXQVCGHGQCAKKA-UHFFFAOYSA-N,,,True
+YDQWDHRMZQUTBA,doi:10.1016/j.ijpx.2026.100539,-5.724,literature_lowdata,YDQWDHRMZQUTBA-UHFFFAOYSA-N,aloe-emodin,,False
+YDQWDHRMZQUTBA,doi:10.1016/j.jct.2016.02.020,-4.3500084895874,thermoml,YDQWDHRMZQUTBA-UHFFFAOYSA-N,"1,8-dihydroxy-3-(hydroxymethyl)anthracene-9,10-dione",,True
+YDQWDHRMZQUTBA,doi:10.3390/molecules27041204,-4.26,literature_lowdata,YDQWDHRMZQUTBA-UHFFFAOYSA-N,aloe-emodin,,False
+YDQWDHRMZQUTBA,doi:10.1038/s41598-025-14777-4,-3.085,literature_flav_quin,YDQWDHRMZQUTBA-UHFFFAOYSA-N,aloe-emodin,,False
+YEACXAZZQQGNIZ,ChEMBL:Aqueous solubility of the compound at room temperature by HPLC,-1.301,ChEMBL,YEACXAZZQQGNIZ-UHFFFAOYSA-N,"2-(3,4-dihydroxyphenyl)-5-hydroxy-3-methoxy-7-(2-piperidin-1-ylethoxy)chromen-4-one;hydrochloride",COC1=C(OC2=CC(=CC(=C2C1=O)O)OCCN3CCCCC3)C4=CC(=C(C=C4)O)O.Cl,True
+YERABYSOHUZTPQ,datasets_new:426,-0.5133,datasets_new,YERABYSOHUZTPQ-UHFFFAOYSA-P,,,True
+YFVGIJBUXMQFOF,ChEMBL:Aqueous solubility of the compound in water after 2 days by HPLC analysis,-5.11,ChEMBL,YFVGIJBUXMQFOF-PJOVQGMDSA-N,"5-hydroxy-2-(4-methoxyphenyl)-7-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-[[(2R,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxymethyl]oxan-2-yl]oxychromen-4-one",C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=CC(=C4C(=C3)OC(=CC4=O)C5=CC=C(C=C5)OC)O)O)O)O)O)O)O,True
+YOQZNGSWXLBCDI,ChEMBL:Solubility in Hanks balanced salt solution at 1 mg after 24 hrs,-6.0969,ChEMBL,YOQZNGSWXLBCDI-UHFFFAOYSA-N,"[2-acetyloxy-5-(3,5,7-triacetyloxy-4-oxochromen-2-yl)phenyl] 4-[(2-methylpropan-2-yl)oxycarbonylamino]cyclohexane-1-carboxylate",CC(=O)OC1=C(C=C(C=C1)C2=C(C(=O)C3=C(O2)C=C(C=C3OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C4CCC(CC4)NC(=O)OC(C)(C)C,True
+YSJLYFKBQPLLIP,ChEMBL:Solubility in water,-3.4935,ChEMBL,YSJLYFKBQPLLIP-UHFFFAOYSA-N,"2-(2,6-dioxopiperidin-3-yl)-4-[2-[2-[2-[5-[3-(6,7,10-trimethoxy-4-oxobenzo[h]chromen-2-yl)phenyl]triazol-1-yl]ethoxy]ethoxy]ethoxy]isoindole-1,3-dione",COC1=C2C(=CC3=C(C2=C(C=C1)OC)OC(=CC3=O)C4=CC(=CC=C4)C5=CN=NN5CCOCCOCCOC6=CC=CC7=C6C(=O)N(C7=O)C8CCC(=O)NC8=O)OC,True
+YXOLAZRVSSWPPT,datasets_inS:734,-6.186,datasets_inS,YXOLAZRVSSWPPT-UHFFFAOYSA-N,,,True
+YXOLAZRVSSWPPT,doi:10.3390/antiox11061183,-5.25,literature_flav_quin,YXOLAZRVSSWPPT-UHFFFAOYSA-N,morin,,True
+YXOLAZRVSSWPPT,doi:10.2147/ijn.s25824,-3.6485,literature_flav_quin,YXOLAZRVSSWPPT-UHFFFAOYSA-N,morin,,True
+YXOLAZRVSSWPPT,datasets_inS:807,-3.14,datasets_inS,YXOLAZRVSSWPPT-UHFFFAOYSA-N,,,True
+YXOLAZRVSSWPPT,AqSolDB,-3.0824090581,AqSolDB,YXOLAZRVSSWPPT-UHFFFAOYSA-N,"2-(2,4-dihydroxyphenyl)-3,5,7-trihydroxychromen-4-one",C1=CC(=C(C=C1O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O,True
+YYTUAOMKIJQQND,ChEMBL:Solubility in Hanks balanced salt solution at 1 mg after 24 hrs,-6.3979,ChEMBL,YYTUAOMKIJQQND-UHFFFAOYSA-N,"[2-hydroxy-5-(3,5,7-trihydroxy-4-oxochromen-2-yl)phenyl] 4-[(2-methylpropan-2-yl)oxycarbonylamino]benzoate",CC(C)(C)OC(=O)NC1=CC=C(C=C1)C(=O)OC2=C(C=CC(=C2)C3=C(C(=O)C4=C(C=C(C=C4O3)O)O)O)O,True
+YYVYAPXYZVYDHN,datasets_inS:669,-4.444,datasets_inS,YYVYAPXYZVYDHN-UHFFFAOYSA-N,,,True
+YYVYAPXYZVYDHN,datasets_inS:808,-3.58,datasets_inS,YYVYAPXYZVYDHN-UHFFFAOYSA-N,,,True
+YYVYAPXYZVYDHN,datasets_inS:760,-2.716,datasets_inS,YYVYAPXYZVYDHN-UHFFFAOYSA-N,,,True
+ZAHQPTJLOCWVPG,structured:2935,-1.839,structured,ZAHQPTJLOCWVPG-UHFFFAOYSA-N,Mitoxantrone dihydrochloride,,True
+ZEFPBRXFTPPLJS,ChEMBL:Aqueous solubility of compound after 24 hrs by HPLC analysis,-2.8286,ChEMBL,ZEFPBRXFTPPLJS-FPFPKEGWSA-N,"[(2R,3R,4S,5R,6S)-4,5-diacetyloxy-6-[5,7-dihydroxy-4-oxo-2-(3,4,5-trihydroxyphenyl)chromen-3-yl]oxy-3-[(2S,3R,4S,5S,6R)-3,4,5-triacetyloxy-6-(acetyloxymethyl)oxan-2-yl]oxyoxan-2-yl]methyl acetate",CC(=O)OC[C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)OC2=C(OC3=CC(=CC(=C3C2=O)O)O)C4=CC(=C(C(=C4)O)O)O)OC(=O)C)OC(=O)C)O[C@H]5[C@@H]([C@H]([C@H]([C@H](O5)COC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C,True
+ZFEGLYHROKAIFG,ChEMBL:Intrinsic solubility of compound by potentiometric titration assay,-4.2309,ChEMBL,ZFEGLYHROKAIFG-UHFFFAOYSA-N,"8-[(3,5-dimethyl-1H-pyrazol-4-yl)oxy]-5-hydroxy-7-methoxy-2-[4-(4-methylpiperazin-1-yl)phenyl]chromen-4-one",CC1=C(C(=NN1)C)OC2=C(C=C(C3=C2OC(=CC3=O)C4=CC=C(C=C4)N5CCN(CC5)C)O)OC,True
+ZFTUAUNLOCNOPR,ChEMBL:Solubility in water,-4.3235,ChEMBL,ZFTUAUNLOCNOPR-LJQANCHMSA-N,"[4-(5,6,7-trihydroxy-4-oxochromen-2-yl)phenyl] (2R)-4-methyl-2-[(3,5,6-trimethylpyrazine-2-carbonyl)amino]pentanoate",CC1=C(N=C(C(=N1)C)C(=O)N[C@H](CC(C)C)C(=O)OC2=CC=C(C=C2)C3=CC(=O)C4=C(O3)C=C(C(=C4O)O)O)C,True
+ZIEWAMOXCOLNSJ,datasets_inS:693,-5.03,datasets_inS,ZIEWAMOXCOLNSJ-UHFFFAOYSA-N,,,True
+ZIIAJIWLQUVGHB,doi:10.3390/ijms22115514,-6.087,literature_flav_quin,ZIIAJIWLQUVGHB-UHFFFAOYSA-N,cirsimaritin,,False
+ZINRVIQBCHAZMM,structured:2742,-2.581,structured,ZINRVIQBCHAZMM-UHFFFAOYSA-N,"1-Amino-2,4-dibromoanthraquinone",,True
+ZLCUIOWQYBYEBG,AqSolDB,-5.8541,AqSolDB,ZLCUIOWQYBYEBG-UHFFFAOYSA-N,1-Amino-2-methylanthraquinone,Cc1ccc2c(c1N)C(=O)c1ccccc1C2=O,True
